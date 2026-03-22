@@ -1,0 +1,6 @@
+country,code,year,adult_population,region,income_group,account_ownership,bank_account,mobile_money,borrowed,saved,govt_transfer
+Ghana,GHA,2011,15512209.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.294253536,0.294253536,,,,
+Ghana,GHA,2014,16743744.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.405057942,0.346183758,0.130065504,0.366596765,0.553160443,0.255462356
+Ghana,GHA,2017,18083712.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.577175264,0.422841658,0.389477818,0.402703097,0.502400169,0.494667252
+Ghana,GHA,2021,20017745.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.682303948,0.391966216,0.596879304,0.522063932,0.685652771,0.655665951
+Ghana,GHA,2024,21563813.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.812430252,0.387411034,0.782813635,0.742406576,0.820131314,0.803642716

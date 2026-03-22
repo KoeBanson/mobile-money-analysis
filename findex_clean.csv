@@ -1,0 +1,772 @@
+country,code,year,adult_population,region,income_group,account_ownership,bank_account,mobile_money,borrowed,saved,govt_transfer
+Afghanistan,AFG,2011,14575546.0,South Asia (excluding high income),Low income,0.090050121,0.090050121,,,,
+Albania,ALB,2011,2281010.0,Europe & Central Asia (excluding high income),Upper middle income,0.282681244,0.282681244,,,,
+Algeria,DZA,2011,26251587.0,Middle East & North Africa (excluding high income),Lower middle income,0.332861125,0.332861125,,,,
+Angola,AGO,2011,12779501.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.392035423,0.392035423,,,,
+Argentina,ARG,2011,30685516.0,Latin America & Caribbean (excluding high income),Upper middle income,0.33130217,0.33130217,,,,
+Armenia,ARM,2011,2457011.0,Europe & Central Asia (excluding high income),Upper middle income,0.174868727,0.174868727,,,,
+Australia,AUS,2011,17830548.0,High income,High income,0.990648467,0.990648467,,,,
+Austria,AUT,2011,7123870.0,High income,High income,0.970817388,0.970817388,,,,
+Azerbaijan,AZE,2011,7034188.0,Europe & Central Asia (excluding high income),Upper middle income,0.149008504,0.149008504,,,,
+Bahrain,BHR,2011,978145.0,High income,High income,0.645145712,0.645145712,,,,
+Bangladesh,BGD,2011,100376575.0,South Asia (excluding high income),Lower middle income,0.317436491,0.317436491,,,,
+Belarus,BLR,2011,8075665.0,Europe & Central Asia (excluding high income),Upper middle income,0.586019795,0.586019795,,,,
+Belgium,BEL,2011,9049843.0,High income,High income,0.963061274,0.963061274,,,,
+Benin,BEN,2011,5496491.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.10463937,0.10463937,,,,
+Bolivia,BOL,2011,6675907.0,Latin America & Caribbean (excluding high income),Lower middle income,0.280291328,0.280291328,,,,
+Bosnia and Herzegovina,BIH,2011,3217823.0,Europe & Central Asia (excluding high income),Upper middle income,0.562116083,0.562116083,,,,
+Botswana,BWA,2011,1340324.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.302600143,0.302600143,,,,
+Brazil,BRA,2011,145842533.0,Latin America & Caribbean (excluding high income),Upper middle income,0.558603848,0.558603848,,,,
+Bulgaria,BGR,2011,6400381.0,Europe & Central Asia (excluding high income),Upper middle income,0.528249019,0.528249019,,,,
+Burkina Faso,BFA,2011,8802362.0,Sub-Saharan Africa (excluding high income),Low income,0.13353092,0.13353092,,,,
+Burundi,BDI,2011,5147947.0,Sub-Saharan Africa (excluding high income),Low income,0.072379846,0.072379846,,,,
+Cambodia,KHM,2011,9675871.0,East Asia & Pacific (excluding high income),Lower middle income,0.036597117,0.036597117,,,,
+Cameroon,CMR,2011,11072780.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.148096124,0.148096124,,,,
+Canada,CAN,2011,28373521.0,High income,High income,0.958046425,0.958046425,,,,
+Central African Republic,CAF,2011,2428582.0,Sub-Saharan Africa (excluding high income),Low income,0.033008091,0.033008091,,,,
+Chad,TCD,2011,6309105.0,Sub-Saharan Africa (excluding high income),Low income,0.089597456,0.089597456,,,,
+Chile,CHL,2011,13480066.0,High income,High income,0.421792855,0.421792855,,,,
+China,CHN,2011,1090576711.0,East Asia & Pacific (excluding high income),Upper middle income,0.638173129,0.638173129,,,,
+Colombia,COL,2011,32481705.0,Latin America & Caribbean (excluding high income),Upper middle income,0.30427801,0.30427801,,,,
+Comoros,COM,2011,382348.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.21694674,0.21694674,,,,
+"Congo, Dem. Rep.",COD,2011,36981603.0,Sub-Saharan Africa (excluding high income),Low income,0.036967262,0.036967262,,,,
+"Congo, Rep.",COG,2011,2658255.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.100480566,0.100480566,,,,
+Costa Rica,CRI,2011,3423771.0,Latin America & Caribbean (excluding high income),Upper middle income,0.503587278,0.503587278,,,,
+Croatia,HRV,2011,3638504.0,High income,High income,0.883910203,0.883910203,,,,
+Cyprus,CYP,2011,936237.0,High income,High income,0.852376451,0.852376451,,,,
+Czechia,CZE,2011,8965818.0,High income,High income,0.806511951,0.806511951,,,,
+Denmark,DNK,2011,4549535.0,High income,High income,0.997367892,0.997367892,,,,
+Djibouti,DJI,2011,591971.0,Middle East & North Africa (excluding high income),Lower middle income,0.122738821,0.122738821,,,,
+Dominican Republic,DOM,2011,6788648.0,Latin America & Caribbean (excluding high income),Upper middle income,0.382046712,0.382046712,,,,
+Ecuador,ECU,2011,10352753.0,Latin America & Caribbean (excluding high income),Upper middle income,0.367355009,0.367355009,,,,
+"Egypt, Arab Rep.",EGY,2011,58969826.0,Middle East & North Africa (excluding high income),Lower middle income,0.097199806,0.097199806,,,,
+El Salvador,SLV,2011,4126198.0,Latin America & Caribbean (excluding high income),Lower middle income,0.137646152,0.137646152,,,,
+Estonia,EST,2011,1128611.0,High income,High income,0.96824276,0.96824276,,,,
+Eswatini,SWZ,2011,680317.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.285694413,0.285694413,,,,
+Finland,FIN,2011,4475337.0,High income,High income,0.99651252,0.99651252,,,,
+France,FRA,2011,52976120.0,High income,High income,0.969838847,0.969838847,,,,
+Gabon,GAB,2011,1077711.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.189465176,0.189465176,,,,
+Georgia,GEO,2011,3084171.0,Europe & Central Asia (excluding high income),Upper middle income,0.329809682,0.329809682,,,,
+Germany,DEU,2011,70576834.0,High income,High income,0.981336173,0.981336173,,,,
+Ghana,GHA,2011,15512209.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.294253536,0.294253536,,,,
+Greece,GRC,2011,9493929.0,High income,High income,0.779398584,0.779398584,,,,
+Guatemala,GTM,2011,8804525.0,Latin America & Caribbean (excluding high income),Upper middle income,0.223188831,0.223188831,,,,
+Guinea,GIN,2011,5771983.0,Sub-Saharan Africa (excluding high income),Low income,0.0368785,0.0368785,,,,
+Haiti,HTI,2011,6250015.0,Latin America & Caribbean (excluding high income),Lower middle income,0.220072688,0.220072688,,,,
+Honduras,HND,2011,5181064.0,Latin America & Caribbean (excluding high income),Lower middle income,0.205122646,0.205122646,,,,
+"Hong Kong SAR, China",HKG,2011,6165173.0,High income,High income,0.886860397,0.886860397,,,,
+Hungary,HUN,2011,8529919.0,High income,High income,0.726743207,0.726743207,,,,
+India,IND,2011,853745004.0,South Asia (excluding high income),Lower middle income,0.352318385,0.352318385,,,,
+Indonesia,IDN,2011,177530453.0,East Asia & Pacific (excluding high income),Lower middle income,0.195819908,0.195819908,,,,
+"Iran, Islamic Rep.",IRN,2011,59270231.0,Middle East & North Africa (excluding high income),Lower middle income,0.736838511,0.736838511,,,,
+Iraq,IRQ,2011,18241367.0,Middle East & North Africa (excluding high income),Upper middle income,0.105537449,0.105537449,,,,
+Ireland,IRL,2011,3598499.0,High income,High income,0.938883535,0.938883535,,,,
+Israel,ISR,2011,5491153.0,High income,High income,0.904686394,0.904686394,,,,
+Italy,ITA,2011,50957209.0,High income,High income,0.710085305,0.710085305,,,,
+Jamaica,JAM,2011,2007871.0,Latin America & Caribbean (excluding high income),Upper middle income,0.709915018,0.709915018,,,,
+Japan,JPN,2011,110945852.0,High income,High income,0.964220483,0.964220483,,,,
+Jordan,JOR,2011,4670454.0,Middle East & North Africa (excluding high income),Upper middle income,0.254710972,0.254710972,,,,
+Kazakhstan,KAZ,2011,12564991.0,Europe & Central Asia (excluding high income),Upper middle income,0.421050923,0.421050923,,,,
+Kenya,KEN,2011,23450849.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.423434544,0.423434544,,,,
+"Korea, Rep.",KOR,2011,41432826.0,High income,High income,0.93046869,0.93046869,,,,
+Kosovo,XKX,2011,1287712.0,Europe & Central Asia (excluding high income),Upper middle income,0.443099658,0.443099658,,,,
+Kuwait,KWT,2011,2266476.0,High income,High income,0.867732441,0.867732441,,,,
+Kyrgyz Republic,KGZ,2011,3813117.0,Europe & Central Asia (excluding high income),Lower middle income,0.037572643,0.037572643,,,,
+Lao PDR,LAO,2011,4035423.0,East Asia & Pacific (excluding high income),Lower middle income,0.26773455,0.26773455,,,,
+Latvia,LVA,2011,1800178.0,High income,High income,0.896588352,0.896588352,,,,
+Lebanon,LBN,2011,3709897.0,Middle East & North Africa (excluding high income),Lower middle income,0.370273272,0.370273272,,,,
+Lesotho,LSO,2011,1266790.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.184970245,0.184970245,,,,
+Liberia,LBR,2011,2309936.0,Sub-Saharan Africa (excluding high income),Low income,0.188014652,0.188014652,,,,
+Lithuania,LTU,2011,2635099.0,High income,High income,0.737551986,0.737551986,,,,
+Luxembourg,LUX,2011,417441.0,High income,High income,0.945867981,0.945867981,,,,
+Madagascar,MDG,2011,12419251.0,Sub-Saharan Africa (excluding high income),Low income,0.055232225,0.055232225,,,,
+Malawi,MWI,2011,7972899.0,Sub-Saharan Africa (excluding high income),Low income,0.165406104,0.165406104,,,,
+Malaysia,MYS,2011,20649116.0,East Asia & Pacific (excluding high income),Upper middle income,0.661738111,0.661738111,,,,
+Mali,MLI,2011,8429981.0,Sub-Saharan Africa (excluding high income),Low income,0.082138534,0.082138534,,,,
+Malta,MLT,2011,351508.0,High income,High income,0.952700727,0.952700727,,,,
+Mauritania,MRT,2011,1903527.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.174618151,0.174618151,,,,
+Mauritius,MUS,2011,986634.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.801232108,0.801232108,,,,
+Mexico,MEX,2011,79795751.0,Latin America & Caribbean (excluding high income),Upper middle income,0.274293832,0.274293832,,,,
+Moldova,MDA,2011,2361620.0,Europe & Central Asia (excluding high income),Upper middle income,0.180663215,0.180663215,,,,
+Mongolia,MNG,2011,1973485.0,East Asia & Pacific (excluding high income),Lower middle income,0.777170918,0.777170918,,,,
+Montenegro,MNE,2011,500343.0,Europe & Central Asia (excluding high income),Upper middle income,0.504380175,0.504380175,,,,
+Nepal,NPL,2011,17498633.0,South Asia (excluding high income),Lower middle income,0.253085585,0.253085585,,,,
+Netherlands,NLD,2011,13694510.0,High income,High income,0.986585294,0.986585294,,,,
+New Zealand,NZL,2011,3443024.0,High income,High income,0.994367277,0.994367277,,,,
+Nicaragua,NIC,2011,3774402.0,Latin America & Caribbean (excluding high income),Lower middle income,0.142183321,0.142183321,,,,
+Niger,NER,2011,8376813.0,Sub-Saharan Africa (excluding high income),Low income,0.015216987,0.015216987,,,,
+Nigeria,NGA,2011,92621676.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.296675377,0.296675377,,,,
+North Macedonia,MKD,2011,1569860.0,Europe & Central Asia (excluding high income),Upper middle income,0.736989466,0.736989466,,,,
+Oman,OMN,2011,1989124.0,High income,High income,0.736024165,0.736024165,,,,
+Pakistan,PAK,2011,120857470.0,South Asia (excluding high income),Lower middle income,0.103062966,0.103062966,,,,
+Panama,PAN,2011,2569368.0,High income,High income,0.249264954,0.249264954,,,,
+Paraguay,PRY,2011,3870412.0,Latin America & Caribbean (excluding high income),Upper middle income,0.217201462,0.217201462,,,,
+Peru,PER,2011,20570757.0,Latin America & Caribbean (excluding high income),Upper middle income,0.204586854,0.204586854,,,,
+Philippines,PHL,2011,62034866.0,East Asia & Pacific (excluding high income),Lower middle income,0.265559261,0.265559261,,,,
+Poland,POL,2011,32308457.0,High income,High income,0.701942895,0.701942895,,,,
+Portugal,PRT,2011,8967347.0,High income,High income,0.812294253,0.812294253,,,,
+Qatar,QAT,2011,1392286.0,High income,High income,0.658753853,0.658753853,,,,
+Romania,ROU,2011,17058580.0,High income,High income,0.445916228,0.445916228,,,,
+Russian Federation,RUS,2011,121177141.0,Europe & Central Asia (excluding high income),Upper middle income,0.481784885,0.481784885,,,,
+Rwanda,RWA,2011,5941330.0,Sub-Saharan Africa (excluding high income),Low income,0.327638222,0.327638222,,,,
+Saudi Arabia,SAU,2011,17354530.0,High income,High income,0.464206603,0.464206603,,,,
+Senegal,SEN,2011,7243499.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.05821141,0.05821141,,,,
+Serbia,SRB,2011,6237019.0,Europe & Central Asia (excluding high income),Upper middle income,0.622162233,0.622162233,,,,
+Sierra Leone,SLE,2011,3534329.0,Sub-Saharan Africa (excluding high income),Low income,0.153417554,0.153417554,,,,
+Singapore,SGP,2011,4359214.0,High income,High income,0.982218923,0.982218923,,,,
+Slovak Republic,SVK,2011,4557830.0,High income,High income,0.795830118,0.795830118,,,,
+Slovenia,SVN,2011,1758964.0,High income,High income,0.971437133,0.971437133,,,,
+South Africa,ZAF,2011,36953226.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.536450756,0.536450756,,,,
+Spain,ESP,2011,39626900.0,High income,High income,0.93277603,0.93277603,,,,
+Sri Lanka,LKA,2011,15571720.0,South Asia (excluding high income),Lower middle income,0.685261647,0.685261647,,,,
+Sudan,SDN,2011,19614991.0,Sub-Saharan Africa (excluding high income),Low income,0.068997979,0.068997979,,,,
+Sweden,SWE,2011,7820937.0,High income,High income,0.989919498,0.989919498,,,,
+Syrian Arab Republic,SYR,2011,14356499.0,Middle East & North Africa (excluding high income),Low income,0.232530858,0.232530858,,,,
+"Taiwan, China",TWN,2011,19429474.0,High income,High income,0.87314893,0.87314893,,,,
+Tajikistan,TJK,2011,4834891.0,Europe & Central Asia (excluding high income),Lower middle income,0.025348573,0.025348573,,,,
+Tanzania,TZA,2011,24470055.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.172577675,0.172577675,,,,
+Thailand,THA,2011,54766867.0,East Asia & Pacific (excluding high income),Upper middle income,0.726664359,0.726664359,,,,
+Togo,TGO,2011,3932998.0,Sub-Saharan Africa (excluding high income),Low income,0.101852403,0.101852403,,,,
+Trinidad and Tobago,TTO,2011,1050120.0,High income,High income,0.759220595,0.759220595,,,,
+Turkiye,TUR,2011,54201890.0,Europe & Central Asia (excluding high income),Upper middle income,0.576014258,0.576014258,,,,
+Turkmenistan,TKM,2011,3877998.0,Europe & Central Asia (excluding high income),Upper middle income,0.004049115,0.004049115,,,,
+Uganda,UGA,2011,16363076.0,Sub-Saharan Africa (excluding high income),Low income,0.204614192,0.204614192,,,,
+Ukraine,UKR,2011,39900312.0,Europe & Central Asia (excluding high income),Lower middle income,0.412685749,0.412685749,,,,
+United Arab Emirates,ARE,2011,5710622.0,High income,High income,0.597323703,0.597323703,,,,
+United Kingdom,GBR,2011,51619966.0,High income,High income,0.972012849,0.972012849,,,,
+United States,USA,2011,248390172.0,High income,High income,0.879578659,0.879578659,,,,
+Uruguay,URY,2011,2578893.0,High income,High income,0.235426009,0.235426009,,,,
+Uzbekistan,UZB,2011,20171292.0,Europe & Central Asia (excluding high income),Lower middle income,0.22503919,0.22503919,,,,
+"Venezuela, RB",VEN,2011,20199432.0,Latin America & Caribbean (excluding high income),Upper middle income,0.441166616,0.441166616,,,,
+Viet Nam,VNM,2011,65955596.0,East Asia & Pacific (excluding high income),Lower middle income,0.213694927,0.213694927,,,,
+West Bank and Gaza,PSE,2011,2199701.0,Middle East & North Africa (excluding high income),Lower middle income,0.194280315,0.194280315,,,,
+"Yemen, Rep.",YEM,2011,15109759.0,Middle East & North Africa (excluding high income),Low income,0.036599538,0.036599538,,,,
+Zambia,ZMB,2011,7506102.0,Sub-Saharan Africa (excluding high income),Low income,0.213649092,0.213649092,,,,
+Zimbabwe,ZWE,2011,7608011.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.396512089,0.396512089,,,,
+Afghanistan,AFG,2014,16708999.0,South Asia (excluding high income),Low income,0.099610012,0.099610012,0.003044038,0.34861543,0.257692991,0.055704564
+Albania,ALB,2014,2322032.0,Europe & Central Asia (excluding high income),Upper middle income,0.379863523,0.379863523,,0.567801993,0.383737602,0.224609164
+Algeria,DZA,2014,27628433.0,Middle East & North Africa (excluding high income),Lower middle income,0.504757907,0.504757907,,0.257866151,0.453138181,0.278242994
+Angola,AGO,2014,14342950.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.293181213,0.293181213,,0.308385324,0.53057903,0.25039279
+Argentina,ARG,2014,31872846.0,Latin America & Caribbean (excluding high income),Upper middle income,0.501972945,0.501972945,0.004323196,0.337041815,0.231395874,0.395543145
+Armenia,ARM,2014,2428128.0,Europe & Central Asia (excluding high income),Upper middle income,0.176690647,0.172399639,0.006578374,0.480211182,0.21000968,0.122709343
+Australia,AUS,2014,18749193.0,High income,High income,0.988595664,0.988595664,,0.761014285,0.814698432,0.973591255
+Austria,AUT,2014,7260944.0,High income,High income,0.967340576,0.967340576,,0.572644582,0.796029266,0.93627225139511
+Azerbaijan,AZE,2014,7283305.0,Europe & Central Asia (excluding high income),Upper middle income,0.291514931,0.291514931,,0.4978431,0.395392039,0.204165289
+Bahrain,BHR,2014,1005566.0,High income,High income,0.819393439,0.819393439,,0.677819992,0.652925276,0.701456847
+Bangladesh,BGD,2014,105778630.0,South Asia (excluding high income),Lower middle income,0.309908189,0.291421029,0.026917143,0.48370029,0.239142207,0.076063223
+Belarus,BLR,2014,7971997.0,Europe & Central Asia (excluding high income),Upper middle income,0.719849861,0.719849861,,0.426200324,0.503928273,0.663942216
+Belgium,BEL,2014,9263588.0,High income,High income,0.981257531,0.981257531,,0.553635781,0.7468845,0.960503073
+Belize,BLZ,2014,228016.0,Latin America & Caribbean (excluding high income),Upper middle income,0.482092497,0.482092497,,0.551699989,0.595080083,0.281369421
+Benin,BEN,2014,6043333.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.166208335,0.159799342,0.020227271,0.39682998,0.610995779,0.082019722
+Bhutan,BTN,2014,523289.0,South Asia (excluding high income),Lower middle income,0.33665913,0.33665913,,0.18382644,0.327476397,0.172252888
+Bolivia,BOL,2014,7120716.0,Latin America & Caribbean (excluding high income),Lower middle income,0.417967196,0.407108203,0.027771435,0.370549839,0.644484146,0.284408351
+Bosnia and Herzegovina,BIH,2014,3077307.0,Europe & Central Asia (excluding high income),Upper middle income,0.526850299,0.526850299,,0.279203442,0.256209511,0.330812723
+Botswana,BWA,2014,1405268.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.519645703,0.492435843,0.207515244,0.699955837,0.581685613,0.459400987
+Brazil,BRA,2014,152293155.0,Latin America & Caribbean (excluding high income),Upper middle income,0.681231585,0.681231585,0.008577455,0.402734976,0.279722786,0.589885012
+Bulgaria,BGR,2014,6271977.0,Europe & Central Asia (excluding high income),Upper middle income,0.629868277,0.629868277,,0.362125075,0.272971827,0.51761943400214
+Burkina Faso,BFA,2014,9623020.0,Sub-Saharan Africa (excluding high income),Low income,0.143575961,0.134244859,0.030809696,0.467622848,0.508167669,0.083237225
+Burundi,BDI,2014,5630929.0,Sub-Saharan Africa (excluding high income),Low income,0.071057586,0.069434607,0.007463846,0.604141932,0.348990717,0.043231989
+Cambodia,KHM,2014,10284331.0,East Asia & Pacific (excluding high income),Lower middle income,0.221652658,0.125564942,0.132945547,0.620573997,0.670040221,0.176459722
+Cameroon,CMR,2014,12084831.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.121777347,0.113510369,0.017966049,0.566898552,0.639611539,0.077370405
+Canada,CAN,2014,29372810.0,High income,High income,0.99103328,0.99103328,,0.850342948,0.822096845,0.969400709
+Chad,TCD,2014,7035329.0,Sub-Saharan Africa (excluding high income),Low income,0.124333451,0.076994981,0.057501066,0.410172333,0.485778534,0.100390304
+Chile,CHL,2014,14064832.0,High income,High income,0.632588778,0.632107562,0.037898508,0.397889841,0.359495015,0.546496581
+China,CHN,2014,1113693456.0,East Asia & Pacific (excluding high income),Upper middle income,0.789652608,0.789652608,,0.43193229,0.720672847,0.490737372
+Colombia,COL,2014,34309704.0,Latin America & Caribbean (excluding high income),Upper middle income,0.389990168,0.383533374,0.02212442,0.431373537,0.438633661,0.326354385
+"Congo, Dem. Rep.",COD,2014,40959603.0,Sub-Saharan Africa (excluding high income),Low income,0.174769844,0.10907591,0.092086641,0.570768841,0.652045654,0.152185614
+"Congo, Rep.",COG,2014,2849454.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.170695977,0.166836554,0.01985446,0.421957072,0.559035921,0.094536351
+Costa Rica,CRI,2014,3611461.0,Latin America & Caribbean (excluding high income),Upper middle income,0.645530648,0.645530648,,0.441616551,0.593616639,0.525320605
+Cote d'Ivoire,CIV,2014,13848553.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.343220227,0.151362557,0.242613766,0.486918708,0.632309629,0.295558588
+Croatia,HRV,2014,3606895.0,High income,High income,0.860250964,0.860250964,,0.614047593,0.518411108,0.760833268
+Cyprus,CYP,2014,991903.0,High income,High income,0.901502022,0.901502022,,0.485548283,0.412406862,0.737803817
+Czechia,CZE,2014,8944904.0,High income,High income,0.821782079,0.821782079,,0.42180053,0.626311745,0.80048213
+Denmark,DNK,2014,4641892.0,High income,High income,1.0,1.0,,0.525467593,0.811663597,0.996919206
+Dominican Republic,DOM,2014,7152325.0,Latin America & Caribbean (excluding high income),Upper middle income,0.540909896,0.53986396,0.023180556,0.558611544,0.572579735,0.382702
+Ecuador,ECU,2014,11054660.0,Latin America & Caribbean (excluding high income),Upper middle income,0.462124251,0.462124251,,0.256366685,0.320846568,0.246636259
+"Egypt, Arab Rep.",EGY,2014,63009609.0,Middle East & North Africa (excluding high income),Lower middle income,0.14126797,0.13651753,0.011449442,0.351519807,0.25928635,0.081219797
+El Salvador,SLV,2014,4304307.0,Latin America & Caribbean (excluding high income),Lower middle income,0.367197118,0.346347202,0.045567878,0.456650879,0.575405368,0.306793999
+Estonia,EST,2014,1110561.0,High income,High income,0.97671671,0.97671671,,0.48558247,0.517583813,0.961417474
+Ethiopia,ETH,2014,55109169.0,Sub-Saharan Africa (excluding high income),Low income,0.217915817,0.217915817,0.0002789486415923,0.435200472,0.481070116,0.056460042
+Finland,FIN,2014,4545771.0,High income,High income,1.0,1.0,,0.68227904,0.710336149,0.985237458
+France,FRA,2014,53825137.0,High income,High income,0.965827529,0.965827529,,0.511122073,0.67145235,0.925287668
+Gabon,GAB,2014,1209169.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.330141832,0.301545536,0.066484249,0.397186599,0.560127454,0.232136996
+Georgia,GEO,2014,3020250.0,Europe & Central Asia (excluding high income),Upper middle income,0.396650699,0.396650699,,0.366455292,0.13320781,0.235810108
+Germany,DEU,2014,69974132.0,High income,High income,0.987604067,0.987604067,,0.551508826,0.798410895,0.95797199
+Ghana,GHA,2014,16743744.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.405057942,0.346183758,0.130065504,0.366596765,0.553160443,0.255462356
+Greece,GRC,2014,9357686.0,High income,High income,0.875186471,0.875186471,,0.324195807,0.236512525,0.609925288
+Guatemala,GTM,2014,9616393.0,Latin America & Caribbean (excluding high income),Upper middle income,0.413492185,0.407867284,0.017702767,0.452081432,0.557452415,0.289841617
+Guinea,GIN,2014,6293415.0,Sub-Saharan Africa (excluding high income),Low income,0.069600173,0.061701273,0.014732857,0.525215609,0.451941015,0.060221789
+Haiti,HTI,2014,6636287.0,Latin America & Caribbean (excluding high income),Lower middle income,0.188586778,0.174960995,0.037826898,0.476573556,0.448268358,0.124274042
+Honduras,HND,2014,5672647.0,Latin America & Caribbean (excluding high income),Lower middle income,0.314863604,0.300436578,0.034087009,0.430918852,0.396811491,0.231010169
+"Hong Kong SAR, China",HKG,2014,6342961.0,High income,High income,0.961476401,0.961476401,,0.676181828,0.673772483,0.852087691
+Hungary,HUN,2014,8464202.0,High income,High income,0.722568274,0.722568274,,0.361848436,0.382045486,0.668687329
+India,IND,2014,907853291.0,South Asia (excluding high income),Lower middle income,0.5314155,0.527538087,0.023522101,0.477883932,0.382760408,0.222408155
+Indonesia,IDN,2014,185894322.0,East Asia & Pacific (excluding high income),Lower middle income,0.360589893,0.359473605,0.004496315,0.568361366,0.692987123,0.233148431
+"Iran, Islamic Rep.",IRN,2014,61676328.0,Middle East & North Africa (excluding high income),Lower middle income,0.922802533,0.921752207,0.044956916,0.818403576,0.421552259,0.867321567
+Iraq,IRQ,2014,20884823.0,Middle East & North Africa (excluding high income),Upper middle income,0.109723491,0.109723491,,0.694200751,0.486185582,0.041682322
+Ireland,IRL,2014,3629630.0,High income,High income,0.947101387,0.947101387,,0.617264947,0.696675062,0.897626136
+Israel,ISR,2014,5787501.0,High income,High income,0.899527758,0.899527758,,0.844841376,0.620526902,0.866889542
+Italy,ITA,2014,51850742.0,High income,High income,0.873345771,0.873345771,,0.609731077,0.565681099,0.732372427
+Jamaica,JAM,2014,2096466.0,Latin America & Caribbean (excluding high income),Upper middle income,0.78458207,0.783459619,0.009165031,0.490412823,0.742741419,0.474137587
+Japan,JPN,2014,110762343.0,High income,High income,0.966455822,0.966455822,,0.594256192,0.719428302,0.893449398
+Jordan,JOR,2014,5205320.0,Middle East & North Africa (excluding high income),Upper middle income,0.246159099,0.246159099,0.004686658,0.331072143,0.292151706,0.133169417
+Kazakhstan,KAZ,2014,12875804.0,Europe & Central Asia (excluding high income),Upper middle income,0.539074168,0.539074168,,0.450238906,0.303391979,0.467352869
+Kenya,KEN,2014,25714887.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.746578329,0.552055402,0.583926337,0.793950501,0.760648718,0.691891883
+"Korea, Rep.",KOR,2014,43035419.0,High income,High income,0.943608135,0.943608135,,0.678764657,0.739186671,0.880696239
+Kosovo,XKX,2014,1334099.0,Europe & Central Asia (excluding high income),Upper middle income,0.47803151,0.47803151,,0.405985314,0.356062413,0.310633379
+Kuwait,KWT,2014,2736473.0,High income,High income,0.729081838,0.729081838,,0.638043872,0.615324665,0.641205548
+Kyrgyz Republic,KGZ,2014,3978542.0,Europe & Central Asia (excluding high income),Lower middle income,0.184706012,0.184706012,,0.382071964,0.361988633,0.150930466
+Latvia,LVA,2014,1719348.0,High income,High income,0.902182506,0.902182506,,0.463570274,0.442537635,0.871597739
+Lebanon,LBN,2014,4265657.0,Middle East & North Africa (excluding high income),Lower middle income,0.469271357,0.469271357,0.006707376,0.388648093,0.471470576,0.330838804
+Lithuania,LTU,2014,2524428.0,High income,High income,0.779062865,0.779062865,,0.3775423,0.536721224,0.728195304
+Luxembourg,LUX,2014,451457.0,High income,High income,0.961686997,0.961686997,,0.788547787,0.777863587,0.934084403
+Madagascar,MDG,2014,13785487.0,Sub-Saharan Africa (excluding high income),Low income,0.085513387,0.057274886,0.043560187,0.573337949,0.396701465,0.054299715
+Malawi,MWI,2014,8735190.0,Sub-Saharan Africa (excluding high income),Low income,0.180924196,0.161356668,0.038441009,0.665366717,0.597115685,0.11435251
+Malaysia,MYS,2014,22158615.0,East Asia & Pacific (excluding high income),Upper middle income,0.806746218,0.806746218,0.028302111,0.620515786,0.815895524,0.625984446
+Mali,MLI,2014,9100789.0,Sub-Saharan Africa (excluding high income),Low income,0.200760415,0.132534052,0.116424546,0.417271084,0.449048841,0.151971404
+Malta,MLT,2014,364279.0,High income,High income,0.963279934,0.963279934,,0.443734787,0.713668377,0.794676906
+Mauritania,MRT,2014,2084692.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.228658822,0.204453831,0.06480396,0.471678227,0.412015165,0.188495855
+Mauritius,MUS,2014,1010413.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.822082722,0.822082722,0.008643314,0.35538087,0.541564802,0.53201917
+Mexico,MEX,2014,84399247.0,Latin America & Caribbean (excluding high income),Upper middle income,0.391408432,0.386953463,0.034240299,0.53029688,0.583820777,0.345472153
+Moldova,MDA,2014,2361002.0,Europe & Central Asia (excluding high income),Upper middle income,0.177557472,0.177557472,,0.479573105,0.441053236,0.152322795
+Mongolia,MNG,2014,2074233.0,East Asia & Pacific (excluding high income),Lower middle income,0.918217819,0.918217819,0.049979871,0.543381113,0.473280371,0.722657059
+Montenegro,MNE,2014,504976.0,Europe & Central Asia (excluding high income),Upper middle income,0.598260088,0.598260088,,0.528092359,0.268002977,0.438705679
+Myanmar,MMR,2014,36618649.0,East Asia & Pacific (excluding high income),Lower middle income,0.22784195,0.226204029,0.001637921,0.427991737,0.4666155,0.043159543
+Namibia,NAM,2014,1427950.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.588338977,0.580632429,0.103590939,0.485298778,0.56943062,0.449977737
+Nepal,NPL,2014,18161615.0,South Asia (excluding high income),Lower middle income,0.338013509,0.338013509,0.003360386,0.590006614,0.446701049,0.098642993
+Netherlands,NLD,2014,13933854.0,High income,High income,0.992956045,0.992956045,,0.468977494,0.744827791,0.97848854
+New Zealand,NZL,2014,3534713.0,High income,High income,0.995255333,0.995255333,,0.811261735,0.869319684,0.979456619
+Nicaragua,NIC,2014,4012287.0,Latin America & Caribbean (excluding high income),Lower middle income,0.19438484,0.188548055,0.010537743,0.430886812,0.513601648,0.141928029
+Niger,NER,2014,9371030.0,Sub-Saharan Africa (excluding high income),Low income,0.067065881,0.034900444,0.038526655,0.709066394,0.610201762,0.057536623
+Nigeria,NGA,2014,100567840.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.444419847,0.441732003,0.022949613,0.457154237,0.689753301,0.370215708
+North Macedonia,MKD,2014,1565432.0,Europe & Central Asia (excluding high income),Upper middle income,0.717984973,0.717984973,,0.461954822,0.392274297,0.559217495
+Norway,NOR,2014,4150602.0,High income,High income,1.0,1.0,,0.73690543,0.897880783,0.992985444
+Pakistan,PAK,2014,128875593.0,South Asia (excluding high income),Lower middle income,0.130361911,0.087061384,0.057997994,0.497547249,0.315578853,0.094542924
+Panama,PAN,2014,2737867.0,High income,High income,0.436621402,0.43403554,0.015579504,0.504925379,0.624865535,0.331187483
+Peru,PER,2014,21413567.0,Latin America & Caribbean (excluding high income),Upper middle income,0.28975232,0.28975232,0.0,0.322440467,0.393173335,0.226289291
+Philippines,PHL,2014,66911959.0,East Asia & Pacific (excluding high income),Lower middle income,0.312858339,0.280657249,0.042258738,0.701457466,0.673395874,0.213555484
+Poland,POL,2014,32293711.0,High income,High income,0.778621706,0.778621706,,0.41167541,0.465528893,0.650427791
+Portugal,PRT,2014,8911922.0,High income,High income,0.873863542,0.873863542,,0.435023395,0.533266925,0.752402567
+Puerto Rico,PRI,2014,2955855.0,High income,High income,0.697352646,0.697352646,,0.381427055,0.442193803,0.635798404
+Romania,ROU,2014,16846776.0,High income,High income,0.608371569,0.607945378,0.00462934,0.486325685,0.364787738,0.433209029
+Russian Federation,RUS,2014,120673872.0,Europe & Central Asia (excluding high income),Upper middle income,0.673830915,0.673830915,,0.370038424,0.407148422,0.577199889
+Rwanda,RWA,2014,6472142.0,Sub-Saharan Africa (excluding high income),Low income,0.421169126,0.381448873,0.180976852,0.514217367,0.551771713,0.279467806
+Saudi Arabia,SAU,2014,20496432.0,High income,High income,0.694095879,0.694095879,,0.564993496,0.453544806,0.511229817
+Senegal,SEN,2014,7858967.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.154245721,0.119218113,0.061883609,0.567230095,0.590461648,0.11924598
+Serbia,SRB,2014,6141282.0,Europe & Central Asia (excluding high income),Upper middle income,0.830923383,0.830923383,,0.406129887,0.277125407,0.636550725
+Sierra Leone,SLE,2014,3858836.0,Sub-Saharan Africa (excluding high income),Low income,0.155800105,0.141488477,0.044523879,0.575573574918191,0.654035543,0.129666402
+Singapore,SGP,2014,4691514.0,High income,High income,0.963525998,0.963525998,0.061494599,0.419131547,0.733594042,0.901556786
+Slovak Republic,SVK,2014,4582684.0,High income,High income,0.772413961,0.772413961,,0.400614091,0.624851166,0.753720867
+Slovenia,SVN,2014,1759867.0,High income,High income,0.972445144,0.972445144,,0.529892046,0.656512348,0.876687359
+Somalia,SOM,2014,6719620.0,Sub-Saharan Africa (excluding high income),Low income,0.386603281,0.078557174,0.370659137,0.569771647,0.371968784,0.381108997
+South Africa,ZAF,2014,38992463.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.703174555,0.687672342,0.144281802,0.861296944,0.663642859,0.657682191
+Spain,ESP,2014,39593406.0,High income,High income,0.975753066,0.975753066,,0.688800623,0.672256352,0.942040621
+Sri Lanka,LKA,2014,15433197.0,South Asia (excluding high income),Lower middle income,0.826913823,0.826913823,0.00076636847651658,0.307080049,0.452060276,0.252414105
+Sudan,SDN,2014,21021157.0,Sub-Saharan Africa (excluding high income),Low income,0.152684333,0.152684333,,0.455031399,0.412628264,0.120165135
+Sweden,SWE,2014,7971436.0,High income,High income,0.997199194,0.997199194,,0.634451483,0.844587279,0.992119149
+Switzerland,CHE,2014,6883205.0,High income,High income,0.979856449,0.979856449,,0.618044785,0.759744556,0.927864703
+"Taiwan, China",TWN,2014,19968635.0,High income,High income,0.913763199,0.913763199,,0.615456081,0.711569579,0.794181896
+Tajikistan,TJK,2014,5217089.0,Europe & Central Asia (excluding high income),Lower middle income,0.114592329,0.114592329,0.0,0.250710111,0.313166904,0.087472838
+Tanzania,TZA,2014,26884351.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.397794763,0.190412307,0.323586983,0.557402269,0.592429409,0.355411008
+Thailand,THA,2014,56707280.0,East Asia & Pacific (excluding high income),Upper middle income,0.781365538,0.781365538,0.013012658,0.52055628,0.80519991,0.367749834
+Togo,TGO,2014,4254423.0,Sub-Saharan Africa (excluding high income),Low income,0.18251463,0.17614923,0.014100388,0.286182318,0.375485469,0.06890109
+Tunisia,TUN,2014,8426960.0,Middle East & North Africa (excluding high income),Lower middle income,0.274323115,0.272632283,0.006187012,0.372205031,0.38011005,0.174028826
+Turkiye,TUR,2014,57336171.0,Europe & Central Asia (excluding high income),Upper middle income,0.566774866,0.565125673,0.008081998,0.610644985,0.411310447,0.495492287
+Uganda,UGA,2014,18082753.0,Sub-Saharan Africa (excluding high income),Low income,0.444471544,0.277834243,0.351003784,0.789697433,0.751820315,0.404022545
+Ukraine,UKR,2014,39385204.0,Europe & Central Asia (excluding high income),Lower middle income,0.527148134,0.527148134,,0.414996041,0.401079222,0.48324928
+United Arab Emirates,ARE,2014,6398423.0,High income,High income,0.837433269,0.832043162,0.114909874,0.638358273,0.665589451,0.766842857
+United Kingdom,GBR,2014,52712003.0,High income,High income,0.989310548,0.989310548,,0.702600161,0.712824584,0.971211168
+United States,USA,2014,254715188.0,High income,High income,0.935838008,0.935838008,,0.773749831,0.7563957,0.92013135
+Uruguay,URY,2014,2625287.0,High income,High income,0.455857273,0.453554098,0.012334332,0.555599889,0.38519835,0.406993989
+Uzbekistan,UZB,2014,21374576.0,Europe & Central Asia (excluding high income),Lower middle income,0.407100129,0.407100129,,0.173582127,0.434732153,0.383700975
+"Venezuela, RB",VEN,2014,21274157.0,Latin America & Caribbean (excluding high income),Upper middle income,0.570263255,0.568573446,0.029790692,0.377614823,0.471546123,0.495986475
+Viet Nam,VNM,2014,68893679.0,East Asia & Pacific (excluding high income),Lower middle income,0.309509468,0.308643549,0.004965069,0.474496234,0.632954749,0.193831297
+West Bank and Gaza,PSE,2014,2416583.0,Middle East & North Africa (excluding high income),Lower middle income,0.242438057,0.242438057,,0.392930966,0.229352566,0.140565776
+"Yemen, Rep.",YEM,2014,16904246.0,Middle East & North Africa (excluding high income),Low income,0.064484819,0.064484819,,0.659823598,0.206403071,0.043817797
+Zambia,ZMB,2014,8358295.0,Sub-Saharan Africa (excluding high income),Low income,0.356448713,0.312924169,0.121143072,0.681286422,0.701214918,0.288592431
+Zimbabwe,ZWE,2014,7862617.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.323892494,0.171894919,0.215955208,0.625091535,0.519738828,0.298961314
+Afghanistan,AFG,2017,18807229.0,South Asia (excluding high income),Low income,0.148933122,0.145470839,0.009138161,0.339189722,0.140166216,0.108268006
+Albania,ALB,2017,2340965.0,Europe & Central Asia (excluding high income),Upper middle income,0.400151702,0.393175046,0.02377762,0.429682048,0.258798287,0.288223722
+Algeria,DZA,2017,28799702.0,Middle East & North Africa (excluding high income),Lower middle income,0.427766256,0.427766256,,0.288700674,0.386612666,0.259755215
+Argentina,ARG,2017,33036043.0,Latin America & Caribbean (excluding high income),Upper middle income,0.487084867,0.479166929,0.024161674,0.374963502,0.303145401,0.401779821
+Armenia,ARM,2017,2384230.0,Europe & Central Asia (excluding high income),Upper middle income,0.477590178,0.453288188,0.09755307,0.553152392,0.312523129,0.415156548
+Australia,AUS,2017,19621820.0,High income,High income,0.995193731,0.995193731,,0.717233767,0.792931423,0.958639895
+Austria,AUT,2017,7481549.0,High income,High income,0.981636643,0.981636643,,0.616029108,0.79595315,0.961199648
+Azerbaijan,AZE,2017,7438923.0,Europe & Central Asia (excluding high income),Upper middle income,0.285712045,0.285712045,,0.506148542,0.26776363,0.24576844
+Bahrain,BHR,2017,1137724.0,High income,High income,0.826128502,0.826128502,,0.601968975,0.548868008,0.772643357
+Bangladesh,BGD,2017,111658076.0,South Asia (excluding high income),Lower middle income,0.50046913,0.409726485,0.212459589,0.367884269,0.275156962,0.341108252
+Belarus,BLR,2017,7909969.0,Europe & Central Asia (excluding high income),Upper middle income,0.81155885,0.81155885,,0.486390846,0.504275761,0.786525246
+Belgium,BEL,2017,9407055.0,High income,High income,0.986383226,0.986383226,,0.544547958,0.699063926,0.97061211
+Benin,BEN,2017,6631280.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.384892214,0.318845146,0.180938376,0.462761392,0.493417632,0.284752512
+Bolivia,BOL,2017,7571421.0,Latin America & Caribbean (excluding high income),Lower middle income,0.544050565,0.512075036,0.071193898,0.446405037,0.548286948,0.400242331
+Bosnia and Herzegovina,BIH,2017,2982772.0,Europe & Central Asia (excluding high income),Upper middle income,0.588434987,0.588434987,,0.237572565,0.212022151,0.502657031
+Botswana,BWA,2017,1470809.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.510324508,0.448283061,0.243783067,0.374924156,0.46843236,0.418076625
+Brazil,BRA,2017,158478074.0,Latin America & Caribbean (excluding high income),Upper middle income,0.700439481,0.700439481,0.048365306,0.399820661,0.324947305,0.578598131
+Bulgaria,BGR,2017,6128150.0,Europe & Central Asia (excluding high income),Upper middle income,0.722040294,0.722040294,,0.375519501,0.41322479,0.649151222
+Burkina Faso,BFA,2017,10570484.0,Sub-Saharan Africa (excluding high income),Low income,0.431599923,0.233405272,0.330227985,0.523299906,0.539315979,0.389153143
+Cambodia,KHM,2017,10807431.0,East Asia & Pacific (excluding high income),Lower middle income,0.216717841,0.1780216892545709,0.056595087,0.587125811,0.515490191,0.155683909
+Cameroon,CMR,2017,13358414.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.345907909,0.268667702,0.151378299,0.526952705,0.569708889,0.285826524
+Canada,CAN,2017,30253020.0,High income,High income,0.997268802,0.997268802,,0.881948607,0.800662789,0.978546568
+Central African Republic,CAF,2017,2404000.0,Sub-Saharan Africa (excluding high income),Low income,0.137459464,0.137459464,,0.36662619,0.397316526,0.09257207
+Chad,TCD,2017,7782131.0,Sub-Saharan Africa (excluding high income),Low income,0.217591927,0.087534968,0.152334098,0.381263609,0.268785689,0.190424376
+Chile,CHL,2017,14675996.0,High income,High income,0.743492432,0.738367048,0.18670815,0.453709515,0.491767373,0.65376593
+China,CHN,2017,1133758537.0,East Asia & Pacific (excluding high income),Upper middle income,0.795313411,0.795313411,,0.448105404,0.497439615,0.665941827
+Colombia,COL,2017,36092425.0,Latin America & Caribbean (excluding high income),Upper middle income,0.457592285,0.448889825,0.047374512,0.412988194,0.387593566,0.373274299
+"Congo, Dem. Rep.",COD,2017,45407203.0,Sub-Saharan Africa (excluding high income),Low income,0.25825675,0.149951964,0.160963406,0.348494785,0.389366711,0.217163287
+"Congo, Rep.",COG,2017,3026298.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.260927488,0.232579674,0.062384391,0.404008414,0.456697531,0.178145364
+Costa Rica,CRI,2017,3790388.0,Latin America & Caribbean (excluding high income),Upper middle income,0.678383576,0.678383576,,0.355600181,0.578432168,0.591781339
+Cote d'Ivoire,CIV,2017,14983416.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.413309552,0.147665969,0.340531734,0.391695376,0.489828327,0.383177671
+Croatia,HRV,2017,3508155.0,High income,High income,0.861434539,0.861434539,,0.511684119,0.469315948,0.831330346
+Cyprus,CYP,2017,1039880.0,High income,High income,0.887157641,0.887157641,,0.439241001,0.435736268,0.801351845
+Czechia,CZE,2017,8934395.0,High income,High income,0.80992266,0.80992266,,0.39256154,0.673239659,0.795568518
+Denmark,DNK,2017,4767144.0,High income,High income,0.999173727,0.999173727,,0.534755537,0.798665437,0.993940889
+Dominican Republic,DOM,2017,7508555.0,Latin America & Caribbean (excluding high income),Upper middle income,0.56239191,0.547829503,0.038946795,0.511251833,0.518903013,0.443890088
+Ecuador,ECU,2017,11800828.0,Latin America & Caribbean (excluding high income),Upper middle income,0.512460172,0.508677729,0.029369748,0.319297881,0.339095435,0.315561209
+"Egypt, Arab Rep.",EGY,2017,66961302.0,Middle East & North Africa (excluding high income),Lower middle income,0.327843607,0.320713584,0.017920163,0.490587986,0.306392511,0.228320486
+El Salvador,SLV,2017,4464670.0,Latin America & Caribbean (excluding high income),Lower middle income,0.303529471,0.293357529,0.035496148,0.225940794,0.379338648,0.236029378
+Estonia,EST,2017,1103273.0,High income,High income,0.979939712,0.979939712,,0.396877414,0.672558601,0.967620091
+Ethiopia,ETH,2017,61575604.0,Sub-Saharan Africa (excluding high income),Low income,0.348275699,0.348275699,0.003159289,0.412215258,0.621826431,0.118924876
+Finland,FIN,2017,4600229.0,High income,High income,0.997854185,0.997854185,,0.613535868,0.723298255,0.983027812
+France,FRA,2017,54658275.0,High income,High income,0.94004046,0.94004046,,0.516054361,0.633060076,0.92190539
+Gabon,GAB,2017,1332068.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.586019984,0.339846588,0.435779884,0.55959033,0.596024432,0.539988513
+"Gambia, The",GMB,2017,1294272.0,Sub-Saharan Africa (excluding high income),Low income,0.285604825,0.285604825,,0.33790394,0.458106879,0.18841304
+Georgia,GEO,2017,2987888.0,Europe & Central Asia (excluding high income),Upper middle income,0.612304463,0.612304463,0.022010216,0.449126515,0.150039846,0.529539395
+Germany,DEU,2017,71374479.0,High income,High income,0.99141186,0.99141186,,0.640730460387056,0.757163988,0.97758171
+Ghana,GHA,2017,18083712.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.577175264,0.422841658,0.389477818,0.402703097,0.502400169,0.494667252
+Greece,GRC,2017,9220190.0,High income,High income,0.854665211,0.854665211,,0.265657401,0.209599635,0.737431021
+Guatemala,GTM,2017,10430246.0,Latin America & Caribbean (excluding high income),Upper middle income,0.441070072,0.435352906,0.02126406,0.324034596,0.422554591,0.332706608
+Guinea,GIN,2017,6873506.0,Sub-Saharan Africa (excluding high income),Low income,0.23486035,0.146278775,0.137804687,0.396155249,0.390894433,0.202478709
+Haiti,HTI,2017,7048972.0,Latin America & Caribbean (excluding high income),Lower middle income,0.326211865,0.281889494,0.135171894,0.39689112,0.440518054,0.275212505
+Honduras,HND,2017,6185475.0,Latin America & Caribbean (excluding high income),Lower middle income,0.453429696,0.429444273,0.061960126,0.336468365,0.417197394,0.372003762
+"Hong Kong SAR, China",HKG,2017,6493265.0,High income,High income,0.952832589,0.952832589,,0.663590346,0.607636499,0.845114352
+Hungary,HUN,2017,8389859.0,High income,High income,0.749449653,0.749449653,,0.247631965,0.368361133,0.71460299
+India,IND,2017,962463650.0,South Asia (excluding high income),Lower middle income,0.798753285,0.798401862,0.019945431,0.423909791,0.335566782,0.286926378
+Indonesia,IDN,2017,193777030.0,East Asia & Pacific (excluding high income),Lower middle income,0.488574509,0.483920589,0.031239157,0.548448868,0.617759807,0.346082624
+"Iran, Islamic Rep.",IRN,2017,63892824.0,Middle East & North Africa (excluding high income),Lower middle income,0.939819167,0.933562762,0.262966091,0.682021745,0.433523423,0.897684729
+Iraq,IRQ,2017,23052127.0,Middle East & North Africa (excluding high income),Upper middle income,0.226651525,0.203255182,0.042147556,0.634414478,0.310142059,0.190585154
+Ireland,IRL,2017,3749429.0,High income,High income,0.953404529,0.953404529,,0.635941432,0.718444124,0.935339662
+Israel,ISR,2017,6131598.0,High income,High income,0.928149668,0.928149668,,0.831834804,0.637217255,0.908485141
+Italy,ITA,2017,52409524.0,High income,High income,0.9378502,0.9378502,,0.559906165,0.6242392,0.896642076
+Japan,JPN,2017,110907804.0,High income,High income,0.98243392,0.98243392,,0.565550868,0.7773522,0.953423359
+Jordan,JOR,2017,6558247.0,Middle East & North Africa (excluding high income),Upper middle income,0.424930235,0.420827774,0.010609684,0.476769056,0.451707555,0.325323054
+Kazakhstan,KAZ,2017,13196334.0,Europe & Central Asia (excluding high income),Upper middle income,0.586975352,0.586975352,,0.455868496,0.358574619,0.538741109
+Kenya,KEN,2017,28150345.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.815675646,0.557179517,0.729316807,0.643736214,0.70324174,0.789628038
+"Korea, Rep.",KOR,2017,44377468.0,High income,High income,0.948510127,0.948510127,,0.726251686,0.688349509,0.923621458
+Kosovo,XKX,2017,1328163.0,Europe & Central Asia (excluding high income),Upper middle income,0.522733969,0.522733969,,0.442185422,0.393452249,0.386451569
+Kuwait,KWT,2017,3138850.0,High income,High income,0.798401514,0.798401514,,0.460907923,0.470917239,0.7482969
+Kyrgyz Republic,KGZ,2017,4195979.0,Europe & Central Asia (excluding high income),Lower middle income,0.399420035,0.382831645,0.031068763,0.321838994,0.237030718,0.360611306
+Lao PDR,LAO,2017,4638548.0,East Asia & Pacific (excluding high income),Lower middle income,0.290564189,0.290564189,,0.42361193,0.601561311,0.133475155
+Latvia,LVA,2017,1657658.0,High income,High income,0.932224723,0.932224723,,0.372710269,0.537999904,0.909200348
+Lebanon,LBN,2017,4654352.0,Middle East & North Africa (excluding high income),Lower middle income,0.447514245,0.447514245,,0.361577424,0.518135496,0.330860101
+Lesotho,LSO,2017,1350411.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.455638157,0.333214801,0.276418432,0.48007564,0.395405441,0.378146595
+Liberia,LBR,2017,2745577.0,Sub-Saharan Africa (excluding high income),Low income,0.357138397,0.215834358,0.208433919,0.555669138,0.680941446,0.27631778
+Libya,LBY,2017,4585159.0,Middle East & North Africa (excluding high income),Upper middle income,0.656675223,0.656675223,,0.580220982,0.613263711,0.318483183
+Lithuania,LTU,2017,2445393.0,High income,High income,0.828838485,0.828838485,,0.458332793,0.634627671,0.775980729
+Luxembourg,LUX,2017,486845.0,High income,High income,0.987678547,0.987678547,,0.793281128,0.769263043,0.983075248
+Madagascar,MDG,2017,15245537.0,Sub-Saharan Africa (excluding high income),Low income,0.178678713,0.095696692,0.120553027,0.479068953,0.442870491,0.150444036
+Malawi,MWI,2017,9645161.0,Sub-Saharan Africa (excluding high income),Low income,0.337139337,0.22991285,0.203028317,0.519993817,0.518270054,0.276124461
+Malaysia,MYS,2017,23682698.0,East Asia & Pacific (excluding high income),Upper middle income,0.853437476,0.851300292,0.108763332,0.397408606,0.63255629,0.704195668
+Maldives,MDV,2017,342024.0,South Asia (excluding high income),Upper middle income,0.795464095,0.794449714,0.233007872,0.327438533,0.42001745,0.678283621
+Mali,MLI,2017,9985747.0,Sub-Saharan Africa (excluding high income),Low income,0.354166789,0.18153943,0.243976486,0.434729975,0.538096514,0.309665065
+Malta,MLT,2017,390899.0,High income,High income,0.973629103,0.973629103,,0.475433002,0.732247275,0.888289123
+Mauritania,MRT,2017,2278505.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.208725063,0.190310601,0.04012378,0.442476169,0.417446409,0.156898415
+Mauritius,MUS,2017,1031251.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.898425267,0.894947191,0.056269371,0.375490852,0.601632974,0.685118081
+Mexico,MEX,2017,88534114.0,Latin America & Caribbean (excluding high income),Upper middle income,0.360417667,0.346219739,0.053232777,0.314576688,0.398746185,0.310371126
+Moldova,MDA,2017,2278507.0,Europe & Central Asia (excluding high income),Upper middle income,0.437856521,0.437856521,,0.54228187,0.546179539,0.403773453
+Mongolia,MNG,2017,2155814.0,East Asia & Pacific (excluding high income),Lower middle income,0.929711716,0.929711716,0.218971478,0.505143107,0.31275997,0.852695186
+Montenegro,MNE,2017,506847.0,Europe & Central Asia (excluding high income),Upper middle income,0.68361794,0.68361794,,0.451704231,0.29060477,0.597949989
+Morocco,MAR,2017,24894226.0,Middle East & North Africa (excluding high income),Lower middle income,0.286444592,0.284105744,0.006392115,0.26471006,0.213594272,0.167148762
+Mozambique,MOZ,2017,14874137.0,Sub-Saharan Africa (excluding high income),Low income,0.416701038,0.330030018,0.218668208,0.501607717,0.428764348,0.34106885
+Myanmar,MMR,2017,38000865.0,East Asia & Pacific (excluding high income),Lower middle income,0.25992298,0.256092444,0.006904999,0.438720329,0.362270896,0.077083127
+Namibia,NAM,2017,1547830.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.806334991,0.773441947,0.434294697,0.63292446,0.626936369,0.714194454
+Nepal,NPL,2017,18869412.0,South Asia (excluding high income),Lower middle income,0.453855766,0.453855766,,0.660715215,0.463058845,0.16306655
+Netherlands,NLD,2017,14234525.0,High income,High income,0.996376136,0.996376136,,0.453713113,0.785195762,0.976579138
+New Zealand,NZL,2017,3788624.0,High income,High income,0.991784474,0.991784474,,0.784810721,0.862545342,0.97321448
+Nicaragua,NIC,2017,4249427.0,Latin America & Caribbean (excluding high income),Lower middle income,0.308619915,0.28432834,0.039274168,0.297101975,0.447766843,0.24572135
+Niger,NER,2017,10546918.0,Sub-Saharan Africa (excluding high income),Low income,0.15523245,0.09516152,0.087172383,0.520514338,0.249844544,0.130275637
+Nigeria,NGA,2017,109170774.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.396668587,0.394054476,0.056061652,0.395575644,0.619603961,0.296604242
+North Macedonia,MKD,2017,1567300.0,Europe & Central Asia (excluding high income),Upper middle income,0.765687709,0.765687709,,0.383180026,0.357799866,0.657952845
+Norway,NOR,2017,4298959.0,High income,High income,0.997451401,0.997451401,,0.777049953,0.902195406,0.990899929
+Pakistan,PAK,2017,135055510.0,South Asia (excluding high income),Lower middle income,0.212932449,0.180493842,0.068855579,0.373667363,0.351350227,0.1769078
+Panama,PAN,2017,2915245.0,High income,High income,0.464942617,0.4582204,0.035031686,0.308443233,0.483871922,0.350298388
+Paraguay,PRY,2017,4382299.0,Latin America & Caribbean (excluding high income),Upper middle income,0.486468607,0.310738919,0.28881767,0.357201593,0.270956266,0.445914989
+Peru,PER,2017,22473210.0,Latin America & Caribbean (excluding high income),Upper middle income,0.42603181,0.4219042,0.026341662,0.364527543,0.401446681,0.338966555
+Philippines,PHL,2017,71585383.0,East Asia & Pacific (excluding high income),Lower middle income,0.344984076,0.31797071,0.04521299,0.586467591,0.587067227,0.250894078
+Poland,POL,2017,32223349.0,High income,High income,0.86733303,0.86733303,,0.503634185,0.518837638,0.818798697
+Portugal,PRT,2017,8871342.0,High income,High income,0.923409885,0.923409885,,0.412605017,0.547807496,0.863091876
+Romania,ROU,2017,16606939.0,High income,High income,0.577518052,0.576390744,0.029901696,0.395131544,0.335266478,0.472252215
+Russian Federation,RUS,2017,120066877.0,Europe & Central Asia (excluding high income),Upper middle income,0.757588881,0.757588881,,0.413212279,0.36196065,0.705228501
+Rwanda,RWA,2017,7050113.0,Sub-Saharan Africa (excluding high income),Low income,0.500197937,0.366573707,0.311146415,0.657350953,0.638098038,0.389231009
+Saudi Arabia,SAU,2017,23241801.0,High income,High income,0.716981166,0.716981166,,0.543137701,0.441932639,0.611679191
+Senegal,SEN,2017,8705549.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.423440154,0.203567182,0.317980906,0.45032354,0.451069902,0.395242234
+Serbia,SRB,2017,6046629.0,Europe & Central Asia (excluding high income),Upper middle income,0.714410465,0.714410465,,0.405097119,0.300801066,0.661068136
+Sierra Leone,SLE,2017,4219730.0,Sub-Saharan Africa (excluding high income),Low income,0.198087606,0.123869678,0.110186137,0.490248163,0.542319826,0.156149945
+Singapore,SGP,2017,4905185.0,High income,High income,0.97931171,0.978122879,0.09548008,0.504476735,0.768801967,0.901014932
+Slovak Republic,SVK,2017,4594115.0,High income,High income,0.841815883,0.841815883,,0.39803201,0.647499848,0.815048114
+Slovenia,SVN,2017,1756994.0,High income,High income,0.975334004,0.975334004,,0.480910368,0.673811442,0.957293946
+South Africa,ZAF,2017,41039555.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.692184942,0.674369196,0.190168459,0.531075091,0.593297297,0.601070915
+South Sudan,SSD,2017,6092487.0,Sub-Saharan Africa (excluding high income),Low income,0.085700039,0.085700039,,0.384683681,0.337245269,0.073484643
+Spain,ESP,2017,39549433.0,High income,High income,0.937557047,0.937557047,,0.595633447,0.682568332,0.90493813
+Sri Lanka,LKA,2017,16017388.0,South Asia (excluding high income),Lower middle income,0.736464608,0.735915248,0.024207601,0.346431068,0.429283712,0.471597028
+Sweden,SWE,2017,8184039.0,High income,High income,0.997422116,0.997422116,,0.541591867,0.83073693,0.983443585
+Switzerland,CHE,2017,7127704.0,High income,High income,0.984296665,0.984296665,,0.669217023,0.815993929,0.964500207
+"Taiwan, China",TWN,2017,20340388.0,High income,High income,0.941796308,0.941796308,,0.586481148,0.737608542,0.771224615
+Tajikistan,TJK,2017,5649763.0,Europe & Central Asia (excluding high income),Lower middle income,0.470243972,0.470243972,,0.33681549,0.32798021,0.439335961
+Tanzania,TZA,2017,30023264.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.46751564,0.209722324,0.385380307,0.412257282,0.483889241,0.429927065
+Thailand,THA,2017,58293189.0,East Asia & Pacific (excluding high income),Upper middle income,0.815940009,0.809575031,0.082568594,0.474583109,0.617900026,0.62273869
+Togo,TGO,2017,4608431.0,Sub-Saharan Africa (excluding high income),Low income,0.452893519,0.340679411,0.214573758,0.402754438,0.452251915,0.313299503
+Trinidad and Tobago,TTO,2017,1090252.0,High income,High income,0.807833517,0.807833517,,0.465549168,0.707270947,0.641134031
+Tunisia,TUN,2017,8662597.0,Middle East & North Africa (excluding high income),Lower middle income,0.369065672,0.36816438,0.020371898,0.450862234,0.393963386,0.294126386
+Turkiye,TUR,2017,60604220.0,Europe & Central Asia (excluding high income),Upper middle income,0.685903081,0.676600284,0.164119521,0.591520058,0.390694166,0.637564892
+Turkmenistan,TKM,2017,4458186.0,Europe & Central Asia (excluding high income),Upper middle income,0.405764132,0.405764132,,0.369415313,0.51041541,0.342975285
+Uganda,UGA,2017,20360656.0,Sub-Saharan Africa (excluding high income),Low income,0.591991512,0.328440546,0.505812429,0.661281454,0.685554055,0.546898322
+Ukraine,UKR,2017,38655749.0,Europe & Central Asia (excluding high income),Lower middle income,0.629023288,0.629023288,,0.468638725,0.396265958,0.607233745
+United Arab Emirates,ARE,2017,7433015.0,High income,High income,0.882103911,0.873908545,0.213317966,0.638642237,0.568147883,0.840400657
+United Kingdom,GBR,2017,53834160.0,High income,High income,0.963663189,0.963663189,,0.746094849,0.739541329,0.956050463
+United States,USA,2017,261470917.0,High income,High income,0.931221843,0.931221843,,0.774319306,0.793441565,0.911061646
+Uruguay,URY,2017,2670291.0,High income,High income,0.638680057,0.638680057,,0.537315594,0.37264757,0.593381817
+Uzbekistan,UZB,2017,22359293.0,Europe & Central Asia (excluding high income),Lower middle income,0.370897363,0.370897363,,0.199889867,0.385054303,0.342220421
+"Venezuela, RB",VEN,2017,22179490.0,Latin America & Caribbean (excluding high income),Upper middle income,0.734945071,0.732206532,0.109703829,0.443009578,0.414886208,0.687667907
+Viet Nam,VNM,2017,71315938.0,East Asia & Pacific (excluding high income),Lower middle income,0.30795793,0.300235432,0.034995007,0.490189603,0.574040362,0.227357268
+West Bank and Gaza,PSE,2017,2625785.0,Middle East & North Africa (excluding high income),Lower middle income,0.250221747,0.250221747,,0.287064936,0.268758691,0.141974398
+Zambia,ZMB,2017,9326870.0,Sub-Saharan Africa (excluding high income),Low income,0.458632575,0.358300358,0.278423918,0.487467196,0.58737945,0.387376949
+Zimbabwe,ZWE,2017,8235262.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.552851376,0.281799819,0.485816322,0.475369351,0.535940043,0.525038541
+Afghanistan,AFG,2021,21791072.0,South Asia (excluding high income),Low income,0.096538218,0.096538218,0.0,0.679691487,0.056150196,0.07881576
+Albania,ALB,2021,2340601.0,Europe & Central Asia (excluding high income),Upper middle income,0.441741743,0.441741743,,0.426860066,0.317851428,0.345528841
+Algeria,DZA,2021,30458426.0,Middle East & North Africa (excluding high income),Lower middle income,0.440970221,0.440970221,,0.375919113,0.456877651,0.337417672
+Argentina,ARG,2021,34481880.0,Latin America & Caribbean (excluding high income),Upper middle income,0.716270859,0.663254395,0.350841379,0.515608246,0.387155475,0.65020214
+Armenia,ARM,2021,2364189.0,Europe & Central Asia (excluding high income),Upper middle income,0.553477333,0.522469373,0.167427431,0.573089583,0.385603011,0.474708688
+Australia,AUS,2021,20888823.0,High income,High income,0.993231498,0.993231498,,0.670019993,0.82980639,0.989495526
+Austria,AUT,2021,7633446.0,High income,High income,0.999507175,0.999507175,,0.640113576,0.919962177,0.9930015
+Azerbaijan,AZE,2022,7732344.0,Europe & Central Asia (excluding high income),Upper middle income,0.462586542,0.462586542,,0.550773888,0.194660901,0.425469317
+Bangladesh,BGD,2021,117641793.0,South Asia (excluding high income),Lower middle income,0.528060649,0.376861865,0.290057918,0.461320374,0.233642128,0.452641569
+Belgium,BEL,2021,9600074.0,High income,High income,0.990056968,0.990056968,,0.562829773,0.716416203,0.97414604
+Benin,BEN,2021,7495327.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.486055301,0.237882556,0.366837175,0.471834121,0.470441571,0.436854441
+Bolivia,BOL,2021,8150856.0,Latin America & Caribbean (excluding high income),Lower middle income,0.68885446,0.679649645,0.129542215,0.481606674,0.559949169,0.55454593
+Bosnia and Herzegovina,BIH,2021,2851847.0,Europe & Central Asia (excluding high income),Upper middle income,0.793378937,0.793378937,,0.41911041,0.487530946,0.665192406
+Botswana,BWA,2022,1588124.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.587631963,0.498797003,0.365681329,0.43264025,0.520439104,0.517839135
+Brazil,BRA,2021,165349748.0,Latin America & Caribbean (excluding high income),Upper middle income,0.840357459,0.835631888,0.269601254,0.587580753,0.462406479,0.765156576
+Bulgaria,BGR,2021,5933315.0,Europe & Central Asia (excluding high income),Upper middle income,0.839665205,0.839665205,,0.477670947,0.522583401,0.752259082
+Burkina Faso,BFA,2021,12018028.0,Sub-Saharan Africa (excluding high income),Low income,0.361085343,0.210526432,0.246651698,0.483717933,0.479752842,0.332947459
+Cambodia,KHM,2021,11527565.0,East Asia & Pacific (excluding high income),Lower middle income,0.333949916,0.325966339,0.065982333,0.55023575,0.322157335,0.260773155
+Cameroon,CMR,2021,15059599.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.51654813,0.235348523,0.424330278,0.585624531,0.590254555,0.498516959
+Canada,CAN,2021,31991096.0,High income,High income,0.99634615,0.99634615,,0.861260296,0.781481854,0.98348147
+Chad,TCD,2022,8962706.0,Sub-Saharan Africa (excluding high income),Low income,0.236513334,0.183170383,0.120867652,0.555314743,0.383459445,0.181332768
+Chile,CHL,2021,15803947.0,High income,High income,0.870620678,0.870620678,,0.436929411,0.580881398,0.842870209
+China,CHN,2021,1157739289.0,East Asia & Pacific (excluding high income),Upper middle income,0.887090217,0.887090217,,0.557127805,0.607884068,0.861900702
+Colombia,COL,2021,39661157.0,Latin America & Caribbean (excluding high income),Upper middle income,0.597159079,0.559431464,0.217662657,0.482360887,0.318990334,0.52109525
+Comoros,COM,2022,495193.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.342501735,0.305175093,0.077259066,0.416095705,0.408047429,0.198071805
+"Congo, Dem. Rep.",COD,2022,51784116.0,Sub-Saharan Africa (excluding high income),Low income,0.274411308,0.096274916,0.226761835,0.511658839,0.363743973,0.259338711
+"Congo, Rep.",COG,2021,3350070.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.471421558,0.181228885,0.367774409,0.415829569,0.455676306,0.443612766
+Costa Rica,CRI,2021,3990389.0,Latin America & Caribbean (excluding high income),Upper middle income,0.684896898,0.684896898,,0.377969648,0.473316623,0.591584698
+Cote d'Ivoire,CIV,2021,16718735.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.507622911,0.205734957,0.403959431,0.461651666,0.427883696,0.476578126
+Croatia,HRV,2021,3348534.0,High income,High income,0.918041947,0.918041947,,0.465129747,0.489842035,0.870846103
+Cyprus,CYP,2021,1094549.0,High income,High income,0.931299046,0.931299046,,0.489509071,0.451399294,0.871941045
+Czechia,CZE,2021,8985899.0,High income,High income,0.949367049,0.949367049,,0.41609589,0.818164827,0.941064975
+Denmark,DNK,2021,4880509.0,High income,High income,1.0,1.0,,0.625474095,0.845691155,1.0
+Dominican Republic,DOM,2021,7960918.0,Latin America & Caribbean (excluding high income),Upper middle income,0.512980113,0.49546077,0.075716879,0.450940706,0.375190208,0.387298993
+Ecuador,ECU,2021,12914981.0,Latin America & Caribbean (excluding high income),Upper middle income,0.641767161,0.641767161,,0.471014897,0.3881664,0.469043638
+"Egypt, Arab Rep.",EGY,2021,72722825.0,Middle East & North Africa (excluding high income),Lower middle income,0.274440057,0.26098911,0.02915438,0.464418889,0.207860694,0.201970288
+El Salvador,SLV,2021,4592875.0,Latin America & Caribbean (excluding high income),Lower middle income,0.358453551,0.307094211,0.109182215,0.298113806,0.383514332,0.278190788
+Estonia,EST,2021,1110971.0,High income,High income,0.993765668,0.993765668,,0.468276853,0.777688964,0.98651407
+Eswatini,SWZ,2022,779017.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.66175801,0.384701269,0.567443942,0.775220731,0.582447951,0.645172853
+Ethiopia,ETH,2022,70814574.0,Sub-Saharan Africa (excluding high income),Low income,0.464800688,0.460486468,0.046384017,0.388982032,0.530915138,0.197188857
+Finland,FIN,2021,4663598.0,High income,High income,0.995301883,0.995301883,,0.604609672,0.762699231,0.984739467
+France,FRA,2021,55812045.0,High income,High income,0.992442955,0.992442955,,0.525783324,0.729155505,0.9844794
+Gabon,GAB,2021,1467427.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.660899713,0.275526987934855,0.574777732,0.570764477,0.614953052,0.655211843
+"Gambia, The",GMB,2022,1458016.0,Sub-Saharan Africa (excluding high income),Low income,0.330110184,0.313944839,0.03745625,0.541952339,0.512100445,0.223675405
+Georgia,GEO,2021,2940933.0,Europe & Central Asia (excluding high income),Upper middle income,0.704986886,0.704718533,0.082312009,0.403329959,0.237090948,0.621655175
+Germany,DEU,2021,71716499.0,High income,High income,0.999765938,0.999765938,,0.663621527,0.855970357,0.994807324
+Ghana,GHA,2021,20017745.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.682303948,0.391966216,0.596879304,0.522063932,0.685652771,0.655665951
+Greece,GRC,2021,9182577.0,High income,High income,0.94884104,0.94884104,,0.477301755,0.450243524,0.913951093
+Guatemala,GTM,2022,11489738.0,Latin America & Caribbean (excluding high income),Upper middle income,0.369778819,0.348501939,0.052358035,0.317083693,0.324893888,0.259240726
+Guinea,GIN,2021,7735937.0,Sub-Saharan Africa (excluding high income),Low income,0.304403355,0.137707459,0.215100208,0.56955286,0.446706118,0.27649795
+Honduras,HND,2021,6863097.0,Latin America & Caribbean (excluding high income),Lower middle income,0.378497022,0.338765086,0.088682307,0.376905927,0.28842809,0.316413146
+"Hong Kong SAR, China",HKG,2021,6637356.0,High income,High income,0.978012444,0.978012444,,0.730059642,0.678953289,0.927671216
+Hungary,HUN,2021,8330756.0,High income,High income,0.882187886,0.882187886,,0.296003408,0.587802937,0.863716877
+Iceland,ISL,2021,297833.0,High income,High income,1.0,1.0,,0.853018602,0.886673528,0.998739952
+India,IND,2021,1033092817.0,South Asia (excluding high income),Lower middle income,0.775291371,0.773020511,0.104396875,0.44794066,0.235476678,0.349317299
+Indonesia,IDN,2021,203818030.0,East Asia & Pacific (excluding high income),Lower middle income,0.517553241,0.505058459,0.092923176,0.415923159,0.490825285,0.371858537
+"Iran, Islamic Rep.",IRN,2021,66867932.0,Middle East & North Africa (excluding high income),Lower middle income,0.899846708,0.896203731,0.123863508,0.610855113,0.466559452,0.844911346
+Iraq,IRQ,2021,25903954.0,Middle East & North Africa (excluding high income),Upper middle income,0.185652818,0.157623938,0.04805505,0.528675561,0.368672591,0.142359959
+Ireland,IRL,2021,3983258.0,High income,High income,0.996633988,0.996633988,,0.617138827,0.852739108,0.9821634
+Israel,ISR,2021,6631697.0,High income,High income,0.929252212,0.929252212,,0.830418162,0.691449115,0.91158672
+Italy,ITA,2021,51815239.0,High income,High income,0.972945565,0.972945565,,0.588985903,0.727433634,0.957753255
+Jamaica,JAM,2021,2248537.0,Latin America & Caribbean (excluding high income),Upper middle income,0.733003615,0.72670044,0.126601306,0.318225033,0.634865813,0.496684523
+Japan,JPN,2021,110830955.0,High income,High income,0.9848942,0.9848942,,0.642210077,0.819419466,0.95790604
+Jordan,JOR,2021,7296924.0,Middle East & North Africa (excluding high income),Upper middle income,0.471196643,0.433539459,0.106597836,0.535250702,0.241415493,0.363697384
+Kazakhstan,KAZ,2021,13791287.0,Europe & Central Asia (excluding high income),Upper middle income,0.811084645,0.811084645,,0.473883208,0.40184757,0.779264798
+Kenya,KEN,2021,31704189.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.791951576,0.505732474,0.686586916,0.761588256,0.66767132,0.775564624
+"Korea, Rep.",KOR,2021,45556455.0,High income,High income,0.986713471,0.986713471,,0.746614464,0.697323405,0.979389372
+Kosovo,XKX,2021,1385580.0,Europe & Central Asia (excluding high income),Upper middle income,0.580119596,0.580119596,,0.407467264,0.382066807,0.475939847
+Kyrgyz Republic,KGZ,2021,4515230.0,Europe & Central Asia (excluding high income),Lower middle income,0.45094844,0.409704875,0.114294363,0.429731124,0.323951572,0.394278384
+Lao PDR,LAO,2021,5024510.0,East Asia & Pacific (excluding high income),Lower middle income,0.37320029,0.37320029,0.054799821,0.416466885,0.564146508,0.212486888
+Latvia,LVA,2021,1596418.0,High income,High income,0.966187205,0.966187205,,0.38923226,0.69549082,0.953466551
+Lebanon,LBN,2021,4108774.0,Middle East & North Africa (excluding high income),Lower middle income,0.207030978,0.207030978,,0.311841898,0.165015361,0.140151427
+Lesotho,LSO,2022,1434393.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.636349094,0.443659163,0.458779246,0.576049475,0.538290592,0.58579537
+Liberia,LBR,2021,3018782.0,Sub-Saharan Africa (excluding high income),Low income,0.516311458,0.285893414,0.362960666,0.604481793,0.580603353,0.460793847
+Lithuania,LTU,2021,2372426.0,High income,High income,0.935322397,0.935322397,,0.25384749,0.656161506,0.907614789
+Madagascar,MDG,2022,17259462.0,Sub-Saharan Africa (excluding high income),Low income,0.262978246,0.139970191,0.190270988,0.437131621,0.298302926,0.238879223
+Malawi,MWI,2021,11111253.0,Sub-Saharan Africa (excluding high income),Low income,0.427078089,0.202217056,0.343476874,0.528844067,0.527127096,0.403109616
+Malaysia,MYS,2021,25769271.0,East Asia & Pacific (excluding high income),Upper middle income,0.883748841,0.88165342,0.279788583,0.320916938,0.703271075,0.792964493
+Mali,MLI,2021,11438992.0,Sub-Saharan Africa (excluding high income),Low income,0.435009858,0.28442909,0.293780615,0.486408231,0.564900637,0.381351367
+Malta,MLT,2021,446624.0,High income,High income,0.964468111,0.964468111,,0.482425305,0.706436996,0.907323635
+Mauritania,MRT,2022,2584547.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.234559362,0.203959785,0.101619569,0.584211078,0.368289662,0.19924938
+Mauritius,MUS,2021,1058961.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.905263444,0.899558713,0.158956646,0.38521003,0.552205294,0.801148911
+Mexico,MEX,2022,93851214.0,Latin America & Caribbean (excluding high income),Upper middle income,0.489714754,0.462440813,0.181400816,0.352231313,0.376989492,0.438593303
+Moldova,MDA,2021,2108305.0,Europe & Central Asia (excluding high income),Upper middle income,0.642455176,0.642455176,,0.45473474,0.525556057,0.597570342
+Mongolia,MNG,2021,2237019.0,East Asia & Pacific (excluding high income),Lower middle income,0.984550191,0.981655966,0.588124931,0.525323074,0.447906886,0.974093442
+Morocco,MAR,2021,26706787.0,Middle East & North Africa (excluding high income),Lower middle income,0.443728342,0.422393377,0.062719723,0.570396629,0.34686711,0.303017411
+Mozambique,MOZ,2021,16874256.0,Sub-Saharan Africa (excluding high income),Low income,0.494927479,0.386349227,0.29376595,0.446650517,0.431435103,0.423195836
+Myanmar,MMR,2021,39685121.0,East Asia & Pacific (excluding high income),Lower middle income,0.477910291,0.361433583,0.290307042,0.330873019,0.419303124,0.399061606
+Namibia,NAM,2021,1715314.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.713463883,0.655741645,0.426246853,0.679526608,0.562764779,0.663734347
+Nepal,NPL,2021,20254590.0,South Asia (excluding high income),Lower middle income,0.540026923,0.528020712,0.060919077,0.539796883711608,0.348316718,0.285776879
+Netherlands,NLD,2021,14717214.0,High income,High income,0.997331679,0.997331679,,0.439169424,0.808165884,0.987854264
+New Zealand,NZL,2021,4122094.0,High income,High income,0.987523815,0.987523815,,0.699079449,0.857996911,0.975985364
+Nicaragua,NIC,2021,4567953.0,Latin America & Caribbean (excluding high income),Lower middle income,0.260328025,0.231914224,0.065580785,0.383077782,0.372083806,0.213706279
+Niger,NER,2022,12328593.0,Sub-Saharan Africa (excluding high income),Low income,0.116855913,0.085496778,0.053773763,0.598468147,0.254238526,0.095899429
+Nigeria,NGA,2021,122350743.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.453166327,0.451398256,0.086502092,0.544112923,0.555183529,0.337399424
+North Macedonia,MKD,2021,1536653.0,Europe & Central Asia (excluding high income),Upper middle income,0.852886913,0.852886913,,0.429072831,0.383781401,0.743226138
+Norway,NOR,2021,4453612.0,High income,High income,0.994777715,0.994777715,,0.784452635,0.871365009,0.994777715
+Pakistan,PAK,2021,146030491.0,South Asia (excluding high income),Lower middle income,0.209806311,0.162881986,0.085374063,0.301630149,0.138728772,0.176233272
+Panama,PAN,2021,3160275.0,High income,High income,0.449670338,0.449670338,,0.294497218,0.377339738,0.364498083
+Paraguay,PRY,2021,4679787.0,Latin America & Caribbean (excluding high income),Upper middle income,0.544199771,0.270838267,0.377008071,0.348339717,0.232211346,0.511553637
+Peru,PER,2021,24463530.0,Latin America & Caribbean (excluding high income),Upper middle income,0.574978561,0.562603056,0.143447853,0.414520698,0.346714084,0.491407135
+Philippines,PHL,2021,77692157.0,East Asia & Pacific (excluding high income),Lower middle income,0.513717639,0.459843281,0.217389093,0.577529583,0.543887748,0.434522965
+Poland,POL,2021,32028961.0,High income,High income,0.957201672,0.957201672,,0.460403184,0.58761044,0.931843994
+Portugal,PRT,2021,8923687.0,High income,High income,0.926495073,0.926495073,,0.373935921,0.632611054,0.906443961
+Romania,ROU,2021,16163817.0,High income,High income,0.691155038,0.691155038,,0.413610055,0.44874513,0.63511122
+Russian Federation,RUS,2021,119582441.0,Europe & Central Asia (excluding high income),Upper middle income,0.897193266,0.88708071,0.329383356,0.510018993,0.373198479,0.874150459
+Saudi Arabia,SAU,2021,23509479.0,High income,High income,0.743207467,0.743207467,,0.597271961,0.630267415,0.734545796
+Senegal,SEN,2021,10017948.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.559644071,0.281348261,0.448898718,0.517838609,0.585153015088202,0.530213007
+Serbia,SRB,2021,5915242.0,Europe & Central Asia (excluding high income),Upper middle income,0.894157368,0.894157368,,0.501161886,0.423362939,0.874851859
+Sierra Leone,SLE,2021,4762478.0,Sub-Saharan Africa (excluding high income),Low income,0.288466045,0.137777879,0.190402143,0.537464813,0.478717532,0.27005587
+Singapore,SGP,2021,4993587.0,High income,High income,0.975498512,0.97189493,0.306042672,0.461829063,0.85518106,0.948380434
+Slovak Republic,SVK,2021,4593346.0,High income,High income,0.956196968,0.956196968,,0.453538751,0.785073454,0.945502544
+Slovenia,SVN,2021,1784150.0,High income,High income,0.990496614,0.990496614,,0.539157737,0.649051413,0.970184087
+South Africa,ZAF,2021,44211052.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.85378112,0.841121969,0.365653075,0.603544224,0.622913556,0.808057748
+South Sudan,SSD,2021,6159568.0,Sub-Saharan Africa (excluding high income),Low income,0.058314075,0.05482994,0.00849857,0.36923072,0.17203206,0.048107097
+Spain,ESP,2021,40639965.0,High income,High income,0.982984395,0.982984395,,0.57913834,0.781291427,0.975296813
+Sri Lanka,LKA,2021,16803664.0,South Asia (excluding high income),Lower middle income,0.892707132,0.889256158,0.031264218,0.419474801,0.46044704,0.55061198
+Sweden,SWE,2021,8517166.0,High income,High income,0.996887647,0.996887647,,0.569120753,0.869578238,0.990595785
+Switzerland,CHE,2021,7337959.0,High income,High income,0.994910311,0.994910311,,0.68493699,0.826861143,0.98216674
+"Taiwan, China",TWN,2021,20568066.0,High income,High income,0.947110381,0.947110381,,0.666197294,0.749745089,0.877492423
+Tajikistan,TJK,2021,6196225.0,Europe & Central Asia (excluding high income),Lower middle income,0.394881618,0.389031633,0.020897526,0.317513245,0.182685873,0.331332088
+Tanzania,TZA,2021,34527295.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.524333347,0.233210156,0.44579487,0.469665961,0.494646317,0.502158398
+Thailand,THA,2021,60059109.0,East Asia & Pacific (excluding high income),Upper middle income,0.955769973,0.941462112,0.59999888,0.558897335,0.670553511,0.920256352
+Togo,TGO,2021,5137794.0,Sub-Saharan Africa (excluding high income),Low income,0.496056349,0.249001487,0.364808073,0.490767186,0.547934988,0.43652718
+Tunisia,TUN,2021,8970562.0,Middle East & North Africa (excluding high income),Lower middle income,0.368532365,0.357118626,0.037122092,0.505834021,0.446872741,0.276944989
+Turkiye,TUR,2021,64398074.0,Europe & Central Asia (excluding high income),Upper middle income,0.740916613,0.733663266,0.182842014,0.649787526,0.204479713,0.676269783
+Uganda,UGA,2021,24351947.0,Sub-Saharan Africa (excluding high income),Low income,0.659140111,0.365607928,0.537962366,0.751302493,0.707888747,0.625776233
+Ukraine,UKR,2021,37851388.0,Europe & Central Asia (excluding high income),Lower middle income,0.835648133,0.835648133,,0.564637028,0.352290222,0.813375187
+United Arab Emirates,ARE,2021,7842387.0,High income,High income,0.85742193,0.84560726,0.132578892,0.435062262,0.335979731,0.76611928
+United Kingdom,GBR,2021,55029201.0,High income,High income,0.997632738,0.997632738,,0.618298663,0.817614129,0.99169397
+United States,USA,2021,270549658.0,High income,High income,0.949532296,0.949532296,,0.761784851,0.786137286,0.929663801
+Uruguay,URY,2021,2725712.0,High income,High income,0.741272677,0.741272677,,0.557796344,0.378714011,0.67985244
+Uzbekistan,UZB,2021,23599241.0,Europe & Central Asia (excluding high income),Lower middle income,0.441347903,0.441347903,,0.302729299,0.278766209,0.417219387
+"Venezuela, RB",VEN,2021,20527738.0,Latin America & Caribbean (excluding high income),Upper middle income,0.843948009,0.840336735,0.303109094,0.439918989,0.372801639,0.811885457
+Viet Nam,VNM,2022,74158712.0,East Asia & Pacific (excluding high income),Lower middle income,0.562657536,0.560644954,0.164659469,0.275401609,0.52404342,0.459787015
+West Bank and Gaza,PSE,2021,2915259.0,Middle East & North Africa (excluding high income),Lower middle income,0.336425509,0.331804059,0.023281278,0.416806245,0.279984265,0.209943334
+"Yemen, Rep.",YEM,2022,21192335.0,Middle East & North Africa (excluding high income),Low income,0.119033656,0.119033656,,0.512811034,0.216445272,0.093345593
+Zambia,ZMB,2021,10800121.0,Sub-Saharan Africa (excluding high income),Low income,0.485218873,0.238444619,0.41631284,0.593185766,0.501426462,0.464465679
+Zimbabwe,ZWE,2021,8977056.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.597459293,0.292496947,0.506324444,0.531081801,0.519546493,0.576650191
+Albania,ALB,2024,2278004.0,Europe & Central Asia (excluding high income),Upper middle income,0.460692506,0.460692506,,0.469624388,0.285806833,0.353089968
+Algeria,DZA,2024,32019804.0,Middle East & North Africa (excluding high income),Lower middle income,0.352901069,0.352901069,,0.341381414,0.380608732,0.130934071
+Argentina,ARG,2024,35433130.0,Latin America & Caribbean (excluding high income),Upper middle income,0.817442447,0.728989947,0.567395437,0.561449707,0.480497543,0.722127353
+Armenia,ARM,2024,2406318.0,Europe & Central Asia (excluding high income),Upper middle income,0.713734735,0.705332707,0.173602692,0.569475036,0.419728244,0.605803804
+Australia,AUS,2024,21852264.0,High income,High income,0.980103778,0.980103778,,,,
+Austria,AUT,2024,7825678.0,High income,High income,0.995084975,0.995084975,,,,
+Azerbaijan,AZE,2024,7885113.0,Europe & Central Asia (excluding high income),Upper middle income,0.563046655573957,0.563046655573957,,0.62661872,0.266569872,0.515916422
+Bahrain,BHR,2024,1277545.0,High income,High income,0.823220521,0.823220521,,,,
+Bangladesh,BGD,2024,122837439.0,South Asia (excluding high income),Lower middle income,0.432839733,0.329478937,0.207683726,0.702552695,0.203888658,0.33947536
+Belgium,BEL,2024,9867164.0,High income,High income,0.982369093,0.982369093,,,,
+Belize,BLZ,2024,300138.0,Latin America & Caribbean (excluding high income),Upper middle income,0.679682002,0.673044577,0.136663451,0.537604075,0.686825938,0.511585794
+Benin,BEN,2024,8207504.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.51843206,0.199061778,0.448728519,0.729546064,0.582242557,0.47747102
+Bolivia,BOL,2024,8553476.0,Latin America & Caribbean (excluding high income),Lower middle income,0.568490527,0.534880593,0.199779285,0.480868961,0.510745411,0.436361349
+Bosnia and Herzegovina,BIH,2024,2764009.0,Europe & Central Asia (excluding high income),Upper middle income,0.774588923,0.774588923,,0.248906645,0.503831187,0.620701862
+Botswana,BWA,2024,1679590.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.614384691,0.416043564,0.516178157,0.589852237,0.547435094,0.569462223
+Brazil,BRA,2024,169047814.0,Latin America & Caribbean (excluding high income),Upper middle income,0.863811782,0.855727692,0.581666157,0.636074463,0.467473184,0.773629526
+Bulgaria,BGR,2024,5509377.0,Europe & Central Asia (excluding high income),Upper middle income,0.84724395,0.84724395,,0.349641437,0.640896457,0.776017333
+Burkina Faso,BFA,2024,13262560.0,Sub-Saharan Africa (excluding high income),Low income,0.514274912,0.205498915,0.441573641,0.684636007,0.560208991,0.484426647
+Cambodia,KHM,2024,12177453.0,East Asia & Pacific (excluding high income),Lower middle income,0.390314429,0.372688785,0.168896941,0.655354059,0.397367924,0.323020485
+Cameroon,CMR,2024,16524096.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.608737909,0.209972994,0.550654518,0.692324966,0.65656563,0.596364668
+Canada,CAN,2024,33960981.0,High income,High income,0.984047126,0.984047126,,,,
+Chad,TCD,2024,10289880.0,Sub-Saharan Africa (excluding high income),Low income,0.208983599,0.150020898,0.133358944,0.776926476,0.455477899,0.180430584
+Chile,CHL,2024,16241277.0,High income,High income,0.850691778,0.850691778,,,,
+China,CHN,2024,1176678702.0,East Asia & Pacific (excluding high income),Upper middle income,0.89383032,0.89383032,,0.539633082,0.75532828,0.887201133
+Colombia,COL,2024,41544122.0,Latin America & Caribbean (excluding high income),Upper middle income,0.570594856,0.433789765,0.391465593,0.463127912,0.346988984,0.492334636
+Comoros,COM,2024,532331.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.454593974,0.408476637,0.140937863,0.681546267,0.443154864,0.283315275
+"Congo, Dem. Rep.",COD,2024,57033055.0,Sub-Saharan Africa (excluding high income),Low income,0.392140115,0.135068648,0.351182388,0.706986604,0.57962713,0.370733968
+"Congo, Rep.",COG,2024,3655093.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.555760388,0.147200014,0.515921177,0.646733408,0.537904533,0.541668672
+Costa Rica,CRI,2024,4118576.0,Latin America & Caribbean (excluding high income),Upper middle income,0.713527071,0.713527071,,0.37723028,0.512792398,0.60458657
+Cote d'Ivoire,CIV,2024,18301587.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.57567627,0.168252205,0.533817788,0.669569898,0.642959056,0.564722836
+Croatia,HRV,2024,3313982.0,High income,High income,0.926404988,0.926404988,,0.527211809,0.653017615,0.884525046
+Cyprus,CYP,2024,1129055.0,High income,High income,0.961259313,0.961259313,,,,
+Czechia,CZE,2024,9161251.0,High income,High income,0.922832885,0.922832885,,,,
+Denmark,DNK,2024,5003352.0,High income,High income,0.986505141,0.986505141,,,,
+Dominican Republic,DOM,2024,8281568.0,Latin America & Caribbean (excluding high income),Upper middle income,0.647779639,0.632920319,0.180158284,0.637816786,0.521282723,0.525255648
+Ecuador,ECU,2024,13484219.0,Latin America & Caribbean (excluding high income),Upper middle income,0.645052104,0.639477053,0.100848646,0.479547621,0.364317486,0.432975618
+"Egypt, Arab Rep.",EGY,2024,77385958.0,Middle East & North Africa (excluding high income),Lower middle income,0.431134368,0.352735535,0.156072041,0.560872486,0.230036909,0.363274534
+El Salvador,SLV,2024,4718943.0,Latin America & Caribbean (excluding high income),Lower middle income,0.434036649,0.428629057,0.058435819,0.378835856,0.404869331,0.279642408
+Estonia,EST,2024,1151475.0,High income,High income,0.989011091,0.989011091,,,,
+Eswatini,SWZ,2024,816208.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.651160267,0.431356222,0.504069176,0.706559241,0.583015914,0.612197604
+Ethiopia,ETH,2024,78031387.0,Sub-Saharan Africa (excluding high income),Low income,0.488302768,0.484704021,0.094548896,0.536654503,0.490748224,0.206564567
+Finland,FIN,2024,4749954.0,High income,High income,0.998426818,0.998426818,,,,
+France,FRA,2024,56825584.0,High income,High income,0.991902372,0.991902372,,,,
+Gabon,GAB,2024,1573811.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.681812563,0.248315312,0.616415501,0.592067953,0.696998434,0.665173146
+"Gambia, The",GMB,2024,1598990.0,Sub-Saharan Africa (excluding high income),Low income,0.381609042,0.308469116,0.190885438,0.575547389,0.564381633,0.277065493
+Georgia,GEO,2024,2933716.0,Europe & Central Asia (excluding high income),Upper middle income,0.788236411,0.788236411,,0.584972551,0.362162361,0.6938014
+Germany,DEU,2024,71691113.0,High income,High income,0.982983236,0.982983236,,,,
+Ghana,GHA,2024,21563813.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.812430252,0.387411034,0.782813635,0.742406576,0.820131314,0.803642716
+Greece,GRC,2024,8991800.0,High income,High income,0.885519759,0.885519759,,,,
+Guatemala,GTM,2024,12299923.0,Latin America & Caribbean (excluding high income),Upper middle income,0.382819484,0.375315801,0.03300105,0.412521779,0.339983209,0.225780382
+Guinea,GIN,2024,8464230.0,Sub-Saharan Africa (excluding high income),Low income,0.36048025,0.169033571,0.258219395,0.755613416,0.51419612,0.317711364
+Honduras,HND,2024,7345357.0,Latin America & Caribbean (excluding high income),Lower middle income,0.424429707,0.39273054,0.108892565,0.494050304,0.41240363,0.300454372
+"Hong Kong SAR, China",HKG,2024,6729811.0,High income,High income,0.973080247,0.973080247,,,,
+Hungary,HUN,2024,8202714.0,High income,High income,0.869605631,0.869605631,,,,
+Iceland,ISL,2024,322325.0,High income,High income,0.998548358,0.998548358,,,,
+India,IND,2024,1077731602.0,South Asia (excluding high income),Lower middle income,0.890248225,0.886553603,0.231007554,0.633357171,0.386467659,0.484579646
+Indonesia,IDN,2024,211076339.0,East Asia & Pacific (excluding high income),Lower middle income,0.563278494,0.523919069,0.220129024,0.476360603,0.529947446982935,0.426932785
+"Iran, Islamic Rep.",IRN,2024,69914781.0,Middle East & North Africa (excluding high income),Lower middle income,0.910610045,0.910610045,0.131040105,0.671335532,0.483508742,0.859849155
+Iraq,IRQ,2024,28355455.0,Middle East & North Africa (excluding high income),Upper middle income,0.301610518,0.282661963,0.118649863,0.729688157,0.433445372,0.249791767
+Ireland,IRL,2024,4298252.0,High income,High income,0.982929182,0.982929182,,,,
+Israel,ISR,2024,7062352.0,High income,High income,0.892691974,0.892691974,,,,
+Italy,ITA,2024,51829051.0,High income,High income,0.860191093,0.860191093,,,,
+Japan,JPN,2024,110011344.0,High income,High income,0.985235592,0.985235592,,,,
+Jordan,JOR,2024,7867178.0,Middle East & North Africa (excluding high income),Upper middle income,0.464573138,0.395770643,0.205639167812616,0.65215713,0.31605578,0.382264798
+Kazakhstan,KAZ,2024,14324777.0,Europe & Central Asia (excluding high income),Upper middle income,0.870486447,0.84197223,0.488575255,0.62828652,0.529590929,0.850222246
+Kenya,KEN,2024,34616135.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.901199174,0.454278444,0.874994113,0.818839859,0.70194167,0.892834971
+"Korea, Rep.",KOR,2024,46039322.0,High income,High income,0.968949449,0.96743749,0.601022033,,,
+Kosovo,XKX,2024,1382360.0,Europe & Central Asia (excluding high income),Upper middle income,0.641617722,0.641617722,,0.406055688,0.351321865,0.47144223
+Kuwait,KWT,2024,3950546.0,High income,High income,0.744578561,0.744578561,,,,
+Kyrgyz Republic,KGZ,2024,4780143.0,Europe & Central Asia (excluding high income),Lower middle income,0.722642376,0.699585473,0.310351086,0.628881007,0.437405947,0.674604547
+Lao PDR,LAO,2024,5322750.0,East Asia & Pacific (excluding high income),Lower middle income,0.376501969,0.372299012,0.118384277,0.463380043,0.356407349,0.26529734
+Latvia,LVA,2024,1582835.0,High income,High income,0.9497331,0.9497331,,,,
+Lebanon,LBN,2024,4231057.0,Middle East & North Africa (excluding high income),Lower middle income,0.230438576,0.215510155,0.027158979,0.555514077,0.285591572,0.202531622
+Lesotho,LSO,2024,1504222.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.615710445,0.335292031,0.534728195,0.643505152,0.541563266,0.58354791
+Liberia,LBR,2024,3295997.0,Sub-Saharan Africa (excluding high income),Low income,0.522139331,0.138832556,0.475292537,0.775105787,0.70169935,0.501906332
+Libya,LBY,2024,5262910.0,Middle East & North Africa (excluding high income),Upper middle income,0.331190908,0.331190908,,0.41709881,0.36999734,0.234731866
+Lithuania,LTU,2024,2444088.0,High income,High income,0.989947156,0.989947156,,,,
+Madagascar,MDG,2024,18851036.0,Sub-Saharan Africa (excluding high income),Low income,0.244501397,0.094532663,0.193550167,0.708498561,0.293806619,0.21744541
+Malawi,MWI,2024,12384937.0,Sub-Saharan Africa (excluding high income),Low income,0.503696725,0.12406691,0.473991978,0.765153832,0.612850136,0.488583209
+Malaysia,MYS,2024,27297352.0,East Asia & Pacific (excluding high income),Upper middle income,0.886918012,0.87183103,0.445049317,0.386677981,0.617350305,0.77466402
+Mali,MLI,2024,12725942.0,Sub-Saharan Africa (excluding high income),Low income,0.547454806,0.184475281,0.483876159,0.742463787,0.657998588,0.517679935
+Malta,MLT,2024,480050.0,High income,High income,0.965581295,0.965581295,,,,
+Mauritania,MRT,2024,2860979.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.27314261,0.27314261,,0.809300985,0.483171766,0.24383903
+Mauritius,MUS,2024,1070318.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.89598448,0.895179808,0.101270672,0.412132083,0.483665409,0.640442374
+Mexico,MEX,2024,97411242.0,Latin America & Caribbean (excluding high income),Upper middle income,0.530320833,0.52389107,0.104373885,0.415319758,0.483414026,0.413942011
+Moldova,MDA,2024,1966418.0,Europe & Central Asia (excluding high income),Upper middle income,0.555442493,0.555442493,,0.465524028,0.408763856,0.504573525
+Mongolia,MNG,2024,2344987.0,East Asia & Pacific (excluding high income),Lower middle income,0.982787008,0.982178824,0.640304314,0.683359428,0.479117369,0.949054234
+Montenegro,MNE,2024,503215.0,Europe & Central Asia (excluding high income),Upper middle income,0.754116297,0.754116297,,0.342416691,0.393759075,0.643412223
+Morocco,MAR,2024,27893979.0,Middle East & North Africa (excluding high income),Lower middle income,0.443863291,0.424611317,0.058756973,0.576170489,0.21660881,0.319918303
+Mozambique,MOZ,2024,18581790.0,Sub-Saharan Africa (excluding high income),Low income,0.543852875,0.250840349,0.45720986,0.660930108,0.477015972,0.505091111
+Namibia,NAM,2024,1858089.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.729187673,0.626974954,0.484473581,0.7239754,0.60564037,0.676188409
+Nepal,NPL,2024,21168213.0,South Asia (excluding high income),Lower middle income,0.599911157,0.575256881,0.105834365,0.704008707,0.374013987,0.280708033
+Netherlands,NLD,2024,15164931.0,High income,High income,0.991715123,0.991715123,,,,
+New Zealand,NZL,2024,4263369.0,High income,High income,0.978647564,0.978647564,,,,
+Nicaragua,NIC,2024,4830854.0,Latin America & Caribbean (excluding high income),Lower middle income,0.234705927,0.215052816,0.080878133,0.4346888,0.378948633,0.163931654
+Niger,NER,2024,13873697.0,Sub-Saharan Africa (excluding high income),Low income,0.148268992,0.126669936,0.057003706,0.774841451,0.33538169,0.122647073
+Nigeria,NGA,2024,133329232.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.632613514,0.597277056,0.327907521,0.78944576,0.72257847,0.544771427
+North Macedonia,MKD,2024,1515847.0,Europe & Central Asia (excluding high income),Upper middle income,0.842548649,0.842548649,,0.456620306,0.468027675,0.751870819
+Norway,NOR,2024,4608487.0,High income,High income,0.985561571,0.985561571,,,,
+Oman,OMN,2024,3775451.0,High income,High income,0.695361597,0.695361597,,0.362448911,0.38932555,0.604434205
+Pakistan,PAK,2024,155833628.0,South Asia (excluding high income),Lower middle income,0.272960072,0.18281262,0.183578643,0.694840042,0.268242065,0.246417988
+Panama,PAN,2024,3331755.0,High income,High income,0.640952131,0.608679812,0.380533533,0.473019933,0.490482213,0.520821085
+Paraguay,PRY,2024,4874331.0,Latin America & Caribbean (excluding high income),Upper middle income,0.60916761,0.455472583,0.359483793,0.548079286,0.375033203,0.554703861
+Peru,PER,2024,25601447.0,Latin America & Caribbean (excluding high income),Upper middle income,0.593098978,0.498244622,0.42497337,0.473391315,0.439908105,0.517140191
+Philippines,PHL,2024,82023644.0,East Asia & Pacific (excluding high income),Lower middle income,0.501824221,0.335357459,0.288000006,0.719743983,0.536381269,0.403338088
+Poland,POL,2024,31148749.0,High income,High income,0.861367118,0.861367118,,0.312759579,0.619721534,0.820873079
+Portugal,PRT,2024,9214262.0,High income,High income,0.913973441,0.913973441,,,,
+Romania,ROU,2024,16033507.0,High income,High income,0.713366719,0.713366719,,0.455227377,0.492689907,0.636113686
+Russian Federation,RUS,2024,118635010.0,Europe & Central Asia (excluding high income),Upper middle income,0.793421267,0.792440189,0.058176187,,,
+Saudi Arabia,SAU,2024,25248449.0,High income,High income,0.788409517,0.779538335,0.365012282,0.556948317,0.571088392,0.757246349
+Senegal,SEN,2024,11094279.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.764609257,0.480495953,0.66912649,0.818579619,0.777029305,0.734799571
+Serbia,SRB,2024,5672737.0,Europe & Central Asia (excluding high income),Upper middle income,0.832544459,0.832544459,,0.442385653,0.503248628,0.770458808
+Sierra Leone,SLE,2024,5200533.0,Sub-Saharan Africa (excluding high income),Low income,0.386205211,0.150133412,0.321957258,0.886702762,0.612622327,0.367338247
+Singapore,SGP,2024,5220107.0,High income,High income,0.979718288,0.978190915,0.564689659,,,
+Slovak Republic,SVK,2024,4563499.0,High income,High income,0.922151185,0.922151185,,,,
+Slovenia,SVN,2024,1803880.0,High income,High income,0.987472573,0.987472573,,,,
+South Africa,ZAF,2024,46723498.0,Sub-Saharan Africa (excluding high income),Upper middle income,0.811259662,0.784330264,0.316232017,0.570654888,0.534028526,0.671721775
+Spain,ESP,2024,41937630.0,High income,High income,0.983807416,0.983807416,,,,
+Sri Lanka,LKA,2024,17109247.0,South Asia (excluding high income),Lower middle income,0.816921294,0.812270146,0.029961648,0.600381178,0.360476519,0.472615307
+Sweden,SWE,2024,8719085.0,High income,High income,0.985654945,0.985654945,,,,
+Switzerland,CHE,2024,7553903.0,High income,High income,0.984123097,0.984123097,,,,
+"Taiwan, China",TWN,2024,20437095.0,High income,High income,0.956207099,0.956207099,,,,
+Tajikistan,TJK,2024,6596875.0,Europe & Central Asia (excluding high income),Lower middle income,0.545193771,0.524742715,0.144302101,0.525454086,0.28299795,0.49334782
+Tanzania,TZA,2024,38155970.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.598275253,0.219441734,0.528539837,0.570273692,0.527142457,0.571374023
+Thailand,THA,2024,60882768.0,East Asia & Pacific (excluding high income),Upper middle income,0.918249815,0.911189014,0.416773814,0.490932598,0.630885964,0.82750813
+Togo,TGO,2024,5593530.0,Sub-Saharan Africa (excluding high income),Low income,0.574329534,0.324420271,0.479918379,0.782489562,0.647646355,0.530959719
+Trinidad and Tobago,TTO,2024,1120989.0,High income,High income,0.745920641,0.745920641,,,,
+Tunisia,TUN,2024,9219268.0,Middle East & North Africa (excluding high income),Lower middle income,0.37844486,0.37737117,0.026456293,0.4350679,0.482495361,0.236811593
+Turkiye,TUR,2024,66691005.0,Europe & Central Asia (excluding high income),Upper middle income,0.815545478,0.815082105,0.233225246,0.646877652,0.412144308,0.714194179
+Uganda,UGA,2024,27277834.0,Sub-Saharan Africa (excluding high income),Low income,0.728273758,0.261733237,0.677382954,0.902138961,0.83405884,0.706418379
+Ukraine,UKR,2024,32338724.0,Europe & Central Asia (excluding high income),Lower middle income,0.875812259,0.875812259,,0.513003128,0.404687738,0.828915173
+United Kingdom,GBR,2024,56450851.0,High income,High income,0.992843093,0.992843093,,,,
+United States,USA,2024,275987833.0,High income,High income,0.970230983,0.970230983,,,,
+Uruguay,URY,2024,2755004.0,High income,High income,0.737451276,0.737451276,,,,
+Uzbekistan,UZB,2024,24646062.0,Europe & Central Asia (excluding high income),Lower middle income,0.59658383,0.59658383,,0.394691922,0.322317783,0.498820428
+"Venezuela, RB",VEN,2024,20899114.0,Latin America & Caribbean (excluding high income),Upper middle income,0.873184628,0.863742959,0.337396759,0.620719224,0.520095215,0.755246952
+Viet Nam,VNM,2024,76663207.0,East Asia & Pacific (excluding high income),Lower middle income,0.705507534,0.698541923,0.38723284,0.431956399,0.685720065,0.623785138
+West Bank and Gaza,PSE,2024,3183655.0,Middle East & North Africa (excluding high income),Lower middle income,0.396209836,0.386652297,0.061631687,0.505766807,0.308783483,0.208346451
+Zambia,ZMB,2024,12029200.0,Sub-Saharan Africa (excluding high income),Low income,0.727024246,0.240723734,0.693107513,0.70147895,0.683997847,0.711568746
+Zimbabwe,ZWE,2024,9588258.0,Sub-Saharan Africa (excluding high income),Lower middle income,0.495216018,0.215661531,0.433317369,0.607937835,0.458511337,0.467037261
+world,WLD,2011,,,,0.50610644,0.50610644,,,,
+world,WLD,2014,,,,0.616740154,0.608543826,0.020785695,,,
+world,WLD,2017,,,,0.693221453,0.678891797,0.044599294,,,
+world,WLD,2021,,,,0.73829921,0.714724042,0.104926593,,,
+world,WLD,2024,,,,0.787424041,0.753073502,0.159704052,,,
+Developing economies,LMY,2011,,,,0.416372667,0.416372667,,,,
+Developing economies,LMY,2014,,,,0.547377867,0.537330459,0.025119968,0.474898926,0.531957252,0.344244288
+Developing economies,LMY,2017,,,,0.639663468,0.622127673,0.053484854,0.443564151,0.4379041616701909,0.444781247
+Developing economies,LMY,2021,,,,0.690001519,0.66127571,0.127402681,0.492511607,0.422519897,0.548159255
+Developing economies,LMY,2024,,,,0.754463783,0.713223553,0.183480079,0.590457232,0.545221471,0.620761643
+East Asia & Pacific (excluding high income),EAP,2011,,,,0.549851834,0.549851834,,,,
+Europe & Central Asia (excluding high income),ECA,2011,,,,0.444287205,0.444287205,,,,
+Middle East & North Africa (excluding high income),MNA,2011,,,,0.3295567,0.3295567,,,,
+Sub-Saharan Africa (excluding high income),SSA,2011,,,,0.233105682,0.233105682,,,,
+East Asia & Pacific (excluding high income),EAP,2014,,,,0.688136459,0.686076236,0.00409759,0.466106954,0.710112196,0.425424865
+Europe & Central Asia (excluding high income),ECA,2014,,,,0.573789112,0.573445062,0.001571051,0.447795107,0.383958057,0.439550525
+Middle East & North Africa (excluding high income),MNA,2014,,,,0.424508791,0.422710692,0.017105702,0.536404091,0.360183655,0.341321374
+Sub-Saharan Africa (excluding high income),SSA,2014,,,,0.341808759,0.288852362,0.113834684,0.545921286,0.595648357,0.275979106
+East Asia & Pacific (excluding high income),EAP,2017,,,,0.703695935,0.701069579,0.01232804,0.468439989,0.521806048,0.573099389
+Europe & Central Asia (excluding high income),ECA,2017,,,,0.655453686,0.653193396,0.033315735,0.459748413,0.376638992,0.548836303
+Middle East & North Africa (excluding high income),MNA,2017,,,,0.53042808,0.523510646,0.09161093,0.531456126,0.375627098,0.441260631
+Sub-Saharan Africa (excluding high income),SSA,2017,,,,0.424583147,0.328046535,0.205407906,0.454530319,0.543909034,0.341628735
+East Asia & Pacific (excluding high income),EAP,2021,,,,0.797010613,0.789460599,0.063435433,0.518577987,0.583644909,0.747595733
+Europe & Central Asia (excluding high income),ECA,2021,,,,0.775996414,0.769528616,0.171931867,0.527229376,0.292777451,0.649249901
+Middle East & North Africa (excluding high income),MNA,2021,,,,0.454130527,0.443243961,0.054282593,0.512106156,0.340248048,0.380121779
+Sub-Saharan Africa (excluding high income),SSA,2021,,,,0.492735586,0.361468719,0.272870258,0.531186281,0.520305526,0.416831236
+East Asia & Pacific (excluding high income),EAP,2024,,,,0.83343266,0.821925209,0.069058118,0.533465134,0.71172144,0.802381778
+Europe & Central Asia (excluding high income),ECA,2024,,,,0.778490635,0.775779213,0.106686028,0.551010567,0.406429594,0.690700825
+Middle East & North Africa (excluding high income),MNA,2024,,,,0.529089187,0.49974486,0.10709366,0.577877673,0.351251841,0.438594013
+Sub-Saharan Africa (excluding high income),SSA,2024,,,,0.581823875,0.378459833,0.399929245,0.704455716,0.607496841,0.505729538
+Latin America & Caribbean (excluding high income),LAC,2011,,,,0.394777033,0.394777033,,,,
+South Asia,SAS,2011,,,,0.322031915,0.322031915,,,,
+Latin America & Caribbean (excluding high income),LAC,2014,,,,0.515667405,0.513063045,0.017104259,0.423607092,0.402736927,0.43101178
+South Asia,SAS,2014,,,,0.46321525,0.453950414,0.026648118,0.478081548,0.362868505,0.191775291
+Latin America & Caribbean (excluding high income),LAC,2017,,,,0.543777324,0.534853502,0.051930481,0.375863223,0.369304955,0.45042275
+South Asia,SAS,2017,,,,0.694137283,0.682321657,0.041844245,0.41485337,0.332120918,0.277890527
+Latin America & Caribbean (excluding high income),LAC,2021,,,,0.671346843,0.650186537,0.219347487,0.478015227,0.404034434,0.597568286
+South Asia,SAS,2021,,,,0.679950356,0.659821581,0.115225283,0.438085716,0.226487525,0.336836384
+Latin America & Caribbean (excluding high income),LAC,2024,,,,0.697191455,0.664234704,0.372803921,0.534172618,0.454249995,0.594080481
+South Asia,SAS,2024,,,,0.775683155,0.753220761,0.219287665,0.646989166,0.356669163,0.441947553
+High income,HIC,2011,,,,0.874835395,0.874835395,,,,
+Low income,LIC,2011,,,,0.104091017,0.104091017,,,,
+Lower middle income,LMC,2011,,,,0.304539943,0.304539943,,,,
+Upper middle income,UMC,2011,,,,0.566489971,0.566489971,,,,
+High income,HIC,2014,,,,0.921518292,0.92145561,0.001740884,,,
+Low income,LIC,2014,,,,0.190874362,0.151917412,0.068218314,0.532513725,0.496007948,0.127685887
+Lower middle income,LMC,2014,,,,0.436380019,0.421044096,0.037093964,0.494289375,0.45253604,0.238898536
+Upper middle income,UMC,2014,,,,0.709032055,0.708286059,0.007058976,0.447284743,0.618231061,0.481330835
+High income,HIC,2017,,,,0.929588596307588,0.92940858,0.005384701,,,
+Low income,LIC,2017,,,,0.319854273,0.234087282,0.15150621,0.446062237,0.478820136,0.230020289
+Lower middle income,LMC,2017,,,,0.600091124,0.577553344,0.068291672,0.446109729,0.412185415,0.316850219
+Upper middle income,UMC,2017,,,,0.725660084,0.722751111,0.024231282,0.440474099,0.460186276,0.612128766
+High income,HIC,2021,,,,0.958343832,0.958235018,0.002525378,,,
+Low income,LIC,2021,,,,0.351821647,0.244577498,0.183073127,0.5125055,0.420349453,0.269404257
+Lower middle income,LMC,2021,,,,0.621104484,0.584613977,0.137601047,0.451956337,0.331207468,0.384251746
+Upper middle income,UMC,2021,,,,0.825561464,0.818618729,0.106433101,0.537037597,0.530370073,0.786005897
+High income,HIC,2024,,,,0.949131387,0.94858257,0.043055753,,,
+Low income,LIC,2024,,,,0.464432333,0.257597745,0.317694503,0.691770014,0.548896955,0.371414022
+Lower middle income,LMC,2024,,,,0.703871704,0.649734164,0.244393827,0.624038271,0.428706254,0.473326804
+Upper middle income,UMC,2024,,,,0.840421009,0.832392924,0.10648931,0.542284682,0.666320634,0.806922366
